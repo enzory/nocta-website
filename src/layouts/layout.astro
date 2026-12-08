@@ -25,6 +25,54 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : null
     })(window,document,'script','dataLayer','GTM-5KRLSJ9P');</script>
     <!-- End Google Tag Manager -->
 
+    {/* Provenance de la visite : posée à la PREMIÈRE page de la session
+         seulement, puis lue par la fiche de devis (FicheReception.astro,
+         champ caché « provenance »). sessionStorage uniquement, effacé à la
+         fermeture de l'onglet. Aucune donnée personnelle. Sans stockage
+         disponible, rien n'est posé et la fiche envoie « Inconnue ». */}
+    <script is:inline>
+      (function () {
+        try {
+          var CLE = 'nocta-provenance';
+          if (sessionStorage.getItem(CLE)) return;
+
+          var nu = function (h) { return (h || '').toLowerCase().replace(/^www\./, ''); };
+          var hote = '';
+          try { if (document.referrer) hote = nu(new URL(document.referrer).hostname); } catch (e) {}
+          if (hote === nu(location.hostname)) hote = '';   // navigation interne : pas une arrivée
+
+          var utm = '';
+          try { utm = new URLSearchParams(location.search).get('utm_source') || ''; } catch (e) {}
+
+          var IA = {
+            'chatgpt.com': 'ChatGPT', 'chat.openai.com': 'ChatGPT',
+            'perplexity.ai': 'Perplexity', 'gemini.google.com': 'Gemini',
+            'claude.ai': 'Claude', 'copilot.microsoft.com': 'Copilot',
+            'chat.mistral.ai': 'Le Chat (Mistral)', 'you.com': 'You.com'
+          };
+          var ia = IA[nu(utm)] || IA[hote];
+
+          var categorie;
+          if (ia) categorie = 'IA : ' + ia;
+          else if (/(^|\.)google\./.test(hote)) categorie = 'Recherche Google';
+          else if (/(^|\.)bing\.com$/.test(hote)) categorie = 'Recherche Bing';
+          else if (/duckduckgo|ecosia|qwant|yahoo/.test(hote)) categorie = 'Autre moteur';
+          else if (/instagram|linkedin|lnkd|facebook/.test(hote)) categorie = 'Réseau social';
+          else if (utm) categorie = 'Campagne : ' + utm;
+          else if (hote) categorie = 'Site externe : ' + hote;
+          else categorie = 'Accès direct ou application';
+
+          sessionStorage.setItem(CLE, JSON.stringify({
+            categorie: categorie,
+            hote: hote,
+            utm: utm,
+            entree: location.pathname,
+            date: new Date().toISOString().slice(0, 10)
+          }));
+        } catch (e) {}
+      })();
+    </script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
