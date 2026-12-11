@@ -268,9 +268,11 @@ const FORMSPREE = 'https://formspree.io/f/maqpwebj';
           <!-- Champs cachés lus par Formspree (complétés en JavaScript à l'envoi) :
                _subject     → « Demande NOCTA — Dîner privé — 12 pers. — 14/12/2026 »
                page_origine → page du site visitée juste avant
-               _next        → page « Merci », si JavaScript est désactivé -->
+               provenance   → arrivée sur le site (IA, Google, direct…), page d'entrée, utm_source
+               _next       → page « Merci », si JavaScript est désactivé -->
           <input type="hidden" name="_subject" id="f-subject" value="Demande NOCTA — site" />
           <input type="hidden" name="page_origine" id="f-origine" value="Inconnue" />
+          <input type="hidden" name="provenance" id="f-provenance" value="Inconnue" />
           {!demo && <input type="hidden" name="_next" value="https://www.noctaparis.fr/merci" />}
 
           <!-- Pied de fiche -->
@@ -832,6 +834,24 @@ const FORMSPREE = 'https://formspree.io/f/maqpwebj';
   try { if (document.referrer) { const u = new URL(document.referrer); origine = u.host === location.host ? u.pathname + u.search : 'Externe : ' + u.host; } } catch {}
   (document.getElementById('f-origine') as HTMLInputElement).value = origine;
 
+  // ── Provenance de la visite (posée par layout.astro à la première page
+  //    de la session). Valeur lisible dans le mail Formspree.
+  let categorieProvenance = 'Inconnue';
+  try {
+    const brut = sessionStorage.getItem('nocta-provenance');
+    if (brut) {
+      const p = JSON.parse(brut) as { categorie?: string; utm?: string; entree?: string; date?: string };
+      categorieProvenance = p.categorie || 'Inconnue';
+      const valeur = [
+        p.categorie,
+        p.entree ? 'entrée : ' + p.entree : '',
+        p.utm ? 'utm_source=' + p.utm : '',
+        p.date,
+      ].filter(Boolean).join(' · ');
+      (document.getElementById('f-provenance') as HTMLInputElement).value = valeur || 'Inconnue';
+    }
+  } catch {}
+
   // Contenu affiché en démo (« ce qui aurait été envoyé »)
   function contenuEmail(fd: FormData): string {
     const lignes = [`Objet : ${fd.get('_subject')}`, ''];
@@ -957,7 +977,7 @@ const FORMSPREE = 'https://formspree.io/f/maqpwebj';
         // (champs désactivés, envoiEnCours) et une page restaurée par le
         // navigateur (retour arrière) ne relance pas ce script.
         const w = window as unknown as { dataLayer?: unknown[] };
-        (w.dataLayer = w.dataLayer || []).push({ event: 'demande_envoyee', formulaire: 'fiche_devis' });
+        (w.dataLayer = w.dataLayer || []).push({ event: 'demande_envoyee', formulaire: 'fiche_devis', provenance: categorieProvenance });
         setTimeout(() => { location.href = '/merci'; }, 3000);
       })
       .catch((err) => { if (err instanceof RefusServeur) echecEnvoi(); else envoiIncertain(); })
