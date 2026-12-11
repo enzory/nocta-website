@@ -21,7 +21,7 @@ Ce format s’adresse à des hôtes qui reçoivent — famille, cercle professio
 
 ## Les formats NOCTA adaptés au 16e
 
-**NOCTA Private** est le format conçu pour les dîners à domicile. Comptez à partir de 70 € HT par personne, chef et service compris, selon le menu défini avec vous. Le menu est construit selon votre table : nombre de convives, régimes alimentaires, saison, degré de formalité souhaité. Pas de carte imposée. Le chef arrive en amont, travaille dans votre cuisine, dresse à l’envoi. La vaisselle reste la vôtre — ou nous pouvons prévoir le matériel nécessaire selon votre équipement.
+**NOCTA Private** est le format conçu pour les dîners à domicile. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous. Le menu est construit selon votre table : nombre de convives, régimes alimentaires, saison, degré de formalité souhaité. Pas de carte imposée. Le chef arrive en amont, travaille dans votre cuisine, dresse à l’envoi. La vaisselle reste la vôtre — ou nous pouvons prévoir le matériel nécessaire selon votre équipement.
 
 **NOCTA Signature** s’adresse aux occasions qui demandent une construction plus poussée : anniversaire de grande ampleur, réception autour d’un vin spécifique, dîner thématique autour d’un terroir ou d’un producteur. Ce format est établi sur devis, après un échange avec Enzo Ryon pour cadrer le concept, les accords mets-vins et la progression du repas.
 
