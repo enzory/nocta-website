@@ -11,7 +11,7 @@ faq:
   - question: "NOCTA intervient-il pour des événements à la Porte de Versailles ?"
     answer: "Oui. NOCTA prend en charge les cocktails, galas et buffets dans les salons et espaces événementiels du 15e arrondissement, y compris les formats liés aux salons professionnels. Nous intervenons aussi bien pour des formats debout que pour des dîners assis en comité restreint."
   - question: "Quel est le budget minimum pour une prestation dans le 15e ?"
-    answer: "NOCTA intervient à partir de 500 € HT de commande, quel que soit le format retenu. Un devis détaillé est établi après échange sur le lieu, le format et le nombre de convives."
+    answer: "NOCTA intervient à partir de 500 € HT pour les entreprises, 550 € TTC pour les particuliers. Un devis détaillé est établi après échange sur le lieu, le format et le nombre de convives."
   - question: "Quel délai pour recevoir un devis ?"
     answer: "Un devis est transmis sous 24 à 48 heures après réception de vos informations : date, lieu, format souhaité, nombre de convives estimé."
   - question: "NOCTA gère-t-il la logistique en parallèle d’un salon professionnel ?"
@@ -30,7 +30,7 @@ Parmi nos clients : Levi’s, Messika, The Galion Project, Colombus Consulting, 
 
 **NOCTA Corporate** est le format le plus mobilisé dans cet arrondissement. Il couvre les cocktails professionnels, les galas et les comités de direction liés à des événements d’entreprise. La prestation inclut la conception du menu, la préparation, le service en salle et, selon le format retenu, la sommellerie au verre. Le buffet livré démarre à 40 € HT par personne. Le cocktail dînatoire démarre à 54 € HT par personne. C’est le format naturellement adapté aux formats de salon ou de convention, où les contraintes de temps, d’espace et de flux sont importantes.
 
-**NOCTA Private** répond aux demandes de dîners à domicile ou de célébrations intimistes dans le 15e. L’arrondissement compte de nombreux appartements spacieux et des résidences disposant de cuisines équipées, ce qui facilite l’intervention d’un chef à domicile. Ce format s’adresse aux particuliers comme aux dirigeants souhaitant recevoir dans un cadre privé en marge d’un événement professionnel. Comptez à partir de 70 € HT par personne, chef et service compris, selon le menu défini avec vous.
+**NOCTA Private** répond aux demandes de dîners à domicile ou de célébrations intimistes dans le 15e. L’arrondissement compte de nombreux appartements spacieux et des résidences disposant de cuisines équipées, ce qui facilite l’intervention d’un chef à domicile. Ce format s’adresse aux particuliers comme aux dirigeants souhaitant recevoir dans un cadre privé en marge d’un événement professionnel. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous.
 
 **NOCTA Signature** est conçu pour les projets qui sortent des formats standards : dîner de gala intégré à un lancement de collection, soirée de fin de salon avec scénographie culinaire construite autour du lieu. Ce format fait l’objet d’un devis spécifique, établi après un échange approfondi sur le contexte, les contraintes et les ambitions de l’événement.
 

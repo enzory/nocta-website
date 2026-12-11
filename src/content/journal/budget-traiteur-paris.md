@@ -1,25 +1,25 @@
 ---
 title: "Quel budget pour un traiteur à Paris en 2026 ?"
-description: "Dès 54 € HT le cocktail, dès 70 € HT le dîner avec chef et service : les vrais prix d’un traiteur à Paris en 2026, détaillés par format."
+description: "Cocktail dès 54 € HT, dîner avec chef et service dès 77 € TTC par personne, prix minimum : les vrais prix d’un traiteur à Paris en 2026, détaillés par format."
 date: 2026-03-26
 author: "Enzo Ryon"
 category: "Guide"
 readTime: 8
 ---
 
-Un traiteur haut de gamme à Paris coûte à partir de 54 € HT par personne, selon le format choisi. Pour un dîner privé avec chef et service, comptez à partir de 70 € HT par personne, selon le menu défini avec vous. Un cocktail est à partir de 54 € HT par personne, sur une base de 12 pièces. Chez NOCTA, le minimum de commande est de 500 € HT, sans minimum de convives — ce qui rend la prestation accessible dès 6-7 personnes pour un dîner.
+Un traiteur à Paris coûte à partir de 54 € HT par personne, selon le format choisi. Pour un dîner privé avec chef et service, comptez au minimum 77 € TTC par personne : c’est un prix plancher, le prix final dépend du menu défini avec vous. Un cocktail est à partir de 54 € HT par personne, sur une base de 12 pièces. Chez NOCTA, les prix sont indiqués HT pour les entreprises et TTC pour les particuliers. Le minimum de commande est de 500 € HT pour les entreprises, 550 € TTC pour les particuliers, sans minimum de convives : un dîner reste accessible dès quelques convives, selon le menu.
 
 Ces chiffres viennent de notre expérience sur plus de 50 événements réalisés à Paris et en Île-de-France, pour des particuliers comme pour des entreprises (Levi’s, The Galion Project, Jus Mundi, Colombus Consulting, entre autres). Voici le détail par format.
 
-## Dîner privé avec chef à domicile : à partir de 70 € HT par personne
+## Dîner privé avec chef à domicile : dès 77 € TTC par personne, prix minimum
 
 C’est le format le plus demandé chez [NOCTA Private](/prestations/private). Le chef cuisine chez vous, le service est assuré sur place, et le rangement est inclus. Le prix par personne dépend de trois facteurs : la complexité du menu, le nombre de convives, et les produits choisis.
 
-Un dîner en 3 temps avec des produits de saison se situe autour de 70 à 80 € par personne, chef et service compris. Un menu en 5 temps avec des produits d’exception (Saint-Jacques, ris de veau, truffe selon la saison) dépasse 150 € par personne.
+Un dîner en 3 temps avec des produits de saison se situe autour de 77 à 88 € TTC par personne, chef et service compris. Un menu en 5 temps avec des produits rares (Saint-Jacques, ris de veau, truffe selon la saison) dépasse 165 € TTC par personne.
 
 Ce prix inclut systématiquement : la conception du menu sur-mesure, les courses et produits, la préparation sur place, le service à table, et le nettoyage complet de la cuisine en fin de soirée. Il n’y a pas de frais cachés.
 
-À retenir : pas de minimum de convives chez NOCTA. Le minimum de commande est de 500 € HT. Concrètement, un dîner pour 6 personnes à 85 € par personne est tout à fait réalisable.
+À retenir : pas de minimum de convives chez NOCTA. Pour un particulier, le minimum de commande est de 550 € TTC. Concrètement, un dîner pour 6 personnes à 95 € TTC par personne est tout à fait réalisable.
 
 ## Cocktail et amuses-bouches : environ 4,50 € la pièce
 
@@ -47,7 +47,7 @@ Quatre facteurs principaux déterminent le budget final.
 
 Le premier est le menu : un menu en 3 temps avec des produits de saison coûte moins qu’un 5 temps avec du homard et de la truffe. Logique, mais important à préciser.
 
-Le deuxième est le nombre de convives : plus il y a de monde, plus le coût par personne peut baisser sur certains postes (déplacement, mise en place). Mais chez NOCTA, il n’y a pas de minimum de convives — juste un minimum de commande à 500 € HT.
+Le deuxième est le nombre de convives : plus il y a de monde, plus le coût par personne peut baisser sur certains postes (déplacement, mise en place). Mais chez NOCTA, il n’y a pas de minimum de convives — juste un minimum de commande : 500 € HT pour les entreprises, 550 € TTC pour les particuliers.
 
 Le troisième est le lieu : un dîner à domicile avec une cuisine équipée ne coûte pas la même chose qu’un événement dans un loft vide où il faut tout apporter.
 

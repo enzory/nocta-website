@@ -11,7 +11,7 @@ faq:
   - question: "Intervenez-vous à Boulogne-Billancourt pour des événements d’entreprise et des dîners privés ?"
     answer: "Oui. Depuis notre base de Courbevoie, nous intervenons à Boulogne-Billancourt pour les deux : cocktails et déjeuners en entreprise, dîners à domicile, réceptions familiales. Le trajet court nous permet une mise en place précise et des ajustements de dernière minute."
   - question: "Quel est le minimum pour faire appel à vous ?"
-    answer: "Nos prestations démarrent à partir de 500 € HT de commande. Un dîner intime avec chef et service en salle entre donc pleinement dans nos formats."
+    answer: "Nos prestations démarrent à partir de 500 € HT pour les entreprises, 550 € TTC pour les particuliers. Un dîner intime avec chef et service en salle entre donc pleinement dans nos formats."
   - question: "Sous quel délai recevons-nous un devis ?"
     answer: "Sous 24 à 48 heures après un premier échange. Le devis détaille le menu, le service et la logistique propres à votre lieu."
   - question: "Proposez-vous un accord mets et vins ?"
@@ -28,7 +28,7 @@ Notre base est à Courbevoie. Boulogne-Billancourt est l’une de nos zones d’
 
 **NOCTA Corporate** est le format le plus sollicité sur cette zone. Il couvre les cocktails dînatoires, les galas d’entreprise et les comités de direction. Le buffet livré démarre à 40 € HT par personne. Le cocktail dînatoire démarre à 54 € HT par personne. Pour un lancement de produit dans un showroom de la rue du Parc-de-Clagny ou un board dinner dans une salle privatisée d’un immeuble de bureaux, l’équipe apporte le matériel nécessaire, gère le dressage à l’envoi et assure le service en salle. La sommellerie est assurée par Enzo Ryon, qui sélectionne les vins en fonction du menu et du budget défini en amont.
 
-**NOCTA Private** s’adresse aux résidents de Boulogne-Billancourt qui souhaitent tenir un dîner à domicile — anniversaire, réunion de famille restreinte, dîner entre associés — sans déléguer l’organisation à un prestataire généraliste. Hugo Vinatier, formé en cuisine étoilée, conçoit le menu autour de votre table, du nombre de convives et des contraintes de votre cuisine. Comptez à partir de 70 € HT par personne, chef et service compris, selon le menu défini avec vous. L’équipe arrive en amont, installe le poste de travail, dresse et assure le service complet, puis repart en laissant les lieux nets.
+**NOCTA Private** s’adresse aux résidents de Boulogne-Billancourt qui souhaitent tenir un dîner à domicile — anniversaire, réunion de famille restreinte, dîner entre associés — sans déléguer l’organisation à un prestataire généraliste. Hugo Vinatier, formé en cuisine étoilée, conçoit le menu autour de votre table, du nombre de convives et des contraintes de votre cuisine. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous. L’équipe arrive en amont, installe le poste de travail, dresse et assure le service complet, puis repart en laissant les lieux nets.
 
 **NOCTA Signature** est mobilisé pour les événements qui nécessitent une construction plus profonde : format de restauration intégré à un événement de communication, dîner de soirée de gala avec découpe en salle, prestation pour un studio cherchant à marquer la fin d’un tournage ou d’une saison. Ce format est établi sur devis, après un échange avec l’équipe pour cerner le cadre précis, les contraintes du lieu et les attendus.
 

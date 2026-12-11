@@ -113,7 +113,7 @@ const faq = [
   },
   {
     q: 'Pour combien de convives ?',
-    a: 'À table, de quelques convives à une cinquantaine, selon le lieu et le mobilier disponible. Il n’y a pas de minimum de convives ; le minimum de commande est de 500 € HT.',
+    a: 'À table, de quelques convives à une cinquantaine, selon le lieu et le mobilier disponible. Il n’y a pas de minimum de convives ; le minimum de commande est de 550 € TTC.',
   },
   {
     q: 'Comment les vins sont-ils facturés ?',
@@ -414,10 +414,10 @@ const faqSchema = {
           <div class="reveal">
             <p class="t-eyebrow text-nocta-grey mb-4">Tarif</p>
             <p class="font-serif text-2xl md:text-3xl font-light text-nocta-black leading-snug mb-6">
-              À partir de 70 € HT par personne.
+              Au minimum 77 € TTC par personne.
             </p>
             <p class="font-sans text-sm font-normal text-nocta-grey leading-relaxed max-w-2xl">
-              Chef et service compris. Minimum de commande : 500 € HT. Le prix évolue avec le menu défini avec vous, les produits choisis et le nombre de convives. Les prix sont indiqués hors taxes ; le devis précise le montant HT, poste par poste.
+              Chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous, des produits choisis et du nombre de convives. Minimum de commande : 550 € TTC. Le devis détaille chaque poste.
             </p>
           </div>
 
@@ -536,7 +536,7 @@ const faqSchema = {
     "provider": {"@id": "https://www.noctaparis.fr/#organisation"},
     "areaServed": [{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}],
     "serviceType": "Chef privé à domicile",
-    "offers": {"@type": "Offer", "priceCurrency": "EUR", "price": "70", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "70", "priceCurrency": "EUR", "valueAddedTaxIncluded": false, "unitText": "par personne", "description": "À partir de 70 € HT par personne, chef et service compris, selon le menu défini avec vous. Minimum de commande : 500 € HT."}}
+    "offers": {"@type": "Offer", "priceCurrency": "EUR", "price": "77", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "77", "priceCurrency": "EUR", "valueAddedTaxIncluded": true, "unitText": "par personne", "description": "Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous. Minimum de commande : 550 € TTC."}}
   })} />
 
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />

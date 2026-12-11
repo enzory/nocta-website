@@ -6,12 +6,12 @@ même offre a moins de raisons de recommander NOCTA. Ce script cherche, dans les
 pages construites, les formulations qui contredisent les faits de référence.
 
 Faits de référence (validés par Enzo le 06/10/2026, complétés le 07/10/2026) :
-  - NOCTA Private : à partir de 70 € HT par personne, chef et service compris, sans plafond (17/11/2026)
+  - NOCTA Private : au minimum 77 € TTC par personne, chef et service compris, sans plafond (11/12/2026)
   - NOCTA Private, convives : à table, de quelques convives à une cinquantaine,
     selon le lieu et le mobilier disponible (location de matériel chiffrée dans le devis)
   - Cocktail : à partir de 54 € HT par personne
   - Plateaux-repas : proposables sur demande, sans prix publié (02/11/2026)
-  - Minimum de commande : 500 € HT, hors livraison (jamais TTC)
+  - Minimum de commande : 500 € HT (entreprises), 550 € TTC (particuliers), hors livraison
   - Réservation : possible dès 24 heures à l'avance, selon disponibilité
     (une semaine conseillée pour les dîners servis et les événements de plus de 50 personnes)
   - Réponse aux demandes de devis : sous 24 à 48 h (urgences : par téléphone) (17/11/2026)
@@ -33,7 +33,7 @@ from bs4 import BeautifulSoup
 FORBIDDEN = [
     # « à partir de / dès / démarre à 55 € » = ancien prix d'entrée Private.
     # (« 55 € HT » pour un buffet reste légitime.)
-    (r"(?:à partir de|dès|démarre à)\s+55\s?(?:€|euros)", "prix Private obsolète (référence : à partir de 70 € HT par personne)"),
+    (r"(?:à partir de|dès|démarre à)\s+55\s?(?:€|euros)", "prix Private obsolète (référence : au minimum 77 € TTC par personne)"),
     # Délais de réservation qui imposent PLUS que 24 heures comme minimum
     # (une recommandation formulée comme un conseil reste autorisée).
     (r"(?:3|trois)\s+jours\s+minimum|minimum\s+(?:de\s+)?(?:3|trois)\s+jours|72\s?(?:h\b|heures)\s+minimum"
@@ -53,7 +53,7 @@ FORBIDDEN = [
      "délai de devis incomplet (référence : sous 24 à 48 h)"),
     # Ancienne fourchette Private plafonnée (remplacée le 17/11/2026).
     (r"\b70\s?(?:€\s?)?(?:et|à|-|–)\s?250\s?(?:€|euros)",
-     "fourchette Private plafonnée (référence : à partir de 70 € HT par personne, sans plafond)"),
+     "fourchette Private plafonnée (référence : au minimum 77 € TTC par personne, sans plafond)"),
     # Le vin n'est pas facturé à la bouteille ouverte (correction d'Enzo, 17/11/2026).
     (r"bouteilles?\s+ouvertes?|bouteilles\s+servies",
      "facturation du vin erronée (référence : vins facturés selon la sélection retenue, détaillés dans le devis)"),
@@ -78,6 +78,12 @@ FORBIDDEN = [
     # Le minimum de commande s'écrit toujours en HT.
     (r"(?<!\d)(?<!\d\s)500\s?€(?!\s?HT)",
      "minimum de commande sans « HT » (référence : 500 € HT, hors livraison)"),
+    # Prix Private en TTC depuis le 11/12/2026 : au minimum 77 € TTC par personne.
+    (r"(?:chef et service compris|NOCTA Private|dîners? privés?|chef (?:privé|à domicile))[^.;]{0,120}\b70\s?€"
+     r"|\b70\s?€\s?HT[^.;]{0,60}chef et service compris",
+     "prix Private en HT (référence : au minimum 77 € TTC par personne, chef et service compris)"),
+    (r"\b77\s?€(?!\s?TTC)", "prix Private sans « TTC » (référence : au minimum 77 € TTC par personne)"),
+    (r"\b550\s?€(?!\s?TTC)", "minimum de commande particuliers sans « TTC » (référence : 550 € TTC)"),
 ]
 
 # Noms de clients autorisés seulement dans les articles du Journal.

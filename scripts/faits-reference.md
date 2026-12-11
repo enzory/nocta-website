@@ -11,14 +11,14 @@ Tout texte publié sur le site doit respecter ces faits. En cas de doute, ne pas
 - Zones : Paris, La Défense, Hauts-de-Seine (Neuilly, Levallois, Puteaux, Boulogne), partout en France sur demande.
 
 ## Prix
-- Tous les prix affichés sont hors taxes (confirmé par Enzo le 05/11/2026).
-- NOCTA Private : « À partir de 70 € HT par personne, chef et service compris, selon le menu défini avec vous. » Aucun plafond affiché (validé par Enzo le 17/11/2026). Ne plus écrire « 70 à 250 € ».
-- Les prix sont présentés hors taxes uniquement ; le devis précise le montant HT, poste par poste (Enzo, 17/11/2026).
+- Particuliers (NOCTA Private) : prix affichés TTC. Entreprises (Corporate : buffet, cocktail, dîner assis d'entreprise) : prix affichés HT (validé par Enzo le 11/12/2026 ; remplace « tous les prix affichés sont hors taxes » du 05/11/2026).
+- NOCTA Private : « Comptez au minimum 77 € TTC par personne, chef et service compris. C'est un prix plancher : le prix final dépend du menu défini avec vous. » Forme courte : « dès 77 € TTC par personne, prix minimum ». Toujours dire que c'est un minimum (Enzo, 11/12/2026). Aucun plafond affiché. Ne plus écrire « 70 € HT » pour le Private.
+- Le devis détaille chaque poste.
 - Cocktail dînatoire : à partir de 54 € HT par personne.
 - Buffet livré : dès 40 € HT par personne.
 - Dîner assis (Corporate) : à partir de 70 € HT par personne ; le prix évolue selon le menu, les envies et les produits travaillés.
 - Corporate : buffet livré dès 40 € HT et cocktail dînatoire dès 54 € HT par personne. Ne jamais attacher le prix du buffet (40 €) à un cocktail.
-- Minimum de commande : 500 € HT, hors livraison. Pas de minimum de convives.
+- Minimum de commande : 500 € HT pour les entreprises, 550 € TTC pour les particuliers, hors livraison. Pas de minimum de convives.
 - Vin : facturé selon la sélection retenue, détaillé dans le devis ; sélection, mise en condition et service compris. Ne jamais écrire « facturé à la bouteille ouverte » ni « seules les bouteilles servies » (correction d'Enzo, 17/11/2026).
 
 ## Ce que NOCTA ne propose pas

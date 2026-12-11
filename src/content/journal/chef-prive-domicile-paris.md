@@ -7,7 +7,7 @@ category: "Guide"
 readTime: 7
 ---
 
-Un chef privé à domicile à Paris, c’est un chef qui vient cuisiner chez vous, avec ses produits, son équipe et son matériel si nécessaire. Chez NOCTA, le chef Hugo Vinatier — formé à L’Astrance (3 étoiles) et aux côtés de Thierry Marx — se déplace avec un maître d’hôtel sommelier et une équipe adaptée au nombre de convives. Le dîner est préparé sur place, servi à table, et la cuisine est rendue propre en fin de soirée. Comptez à partir de 70 € HT par personne selon le menu, chef et service compris, avec un minimum de commande de 500 € HT. NOCTA peut intervenir dès 24 heures à l’avance, selon disponibilité.
+Un chef privé à domicile à Paris, c’est un chef qui vient cuisiner chez vous, avec ses produits, son équipe et son matériel si nécessaire. Chez NOCTA, le chef Hugo Vinatier — formé à L’Astrance (3 étoiles) et aux côtés de Thierry Marx — se déplace avec un maître d’hôtel sommelier et une équipe adaptée au nombre de convives. Le dîner est préparé sur place, servi à table, et la cuisine est rendue propre en fin de soirée. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous. Le minimum de commande est de 550 € TTC. NOCTA peut intervenir dès 24 heures à l’avance, selon disponibilité.
 
 Voici le déroulé concret d’un dîner privé à domicile avec NOCTA, de la prise de contact au dernier coup d’éponge.
 
@@ -39,11 +39,11 @@ Le rangement et le nettoyage sont faits dans la foulée. La cuisine est rendue p
 
 ## Combien coûte un chef privé à domicile à Paris
 
-Le prix d’un chef privé à domicile chez NOCTA commence à 70 € HT par personne, sans plafond : il dépend du menu défini avec vous. Ce tarif inclut tout : la conception du menu, les courses et produits, la préparation sur place, le service à table avec sommelier, et le nettoyage complet.
+Pour un chef privé à domicile chez NOCTA, comptez au minimum 77 € TTC par personne, sans plafond. C’est un prix plancher : le prix final dépend du menu défini avec vous. Ce tarif inclut tout : la conception du menu, les courses et produits, la préparation sur place, le service à table avec sommelier, et le nettoyage complet.
 
 Un dîner en 3 temps avec des produits de saison se situe autour de 70 à 80 € par personne. Un menu en 5 temps avec des produits d’exception — Saint-Jacques, ris de veau, truffe selon la saison — dépasse 150 € par personne.
 
-Le minimum de commande est de 500 € HT, sans minimum de convives. Un dîner pour 6 personnes à 85 € par personne est tout à fait réalisable.
+Le minimum de commande est de 550 € TTC, sans minimum de convives. Un dîner pour 6 personnes à 95 € TTC par personne est tout à fait réalisable.
 
 Pour un comparatif détaillé de tous les formats et budgets, consultez [notre guide des prix d’un traiteur à Paris en 2026](/journal/budget-traiteur-paris).
 
