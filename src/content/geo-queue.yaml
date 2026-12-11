@@ -35,9 +35,9 @@ topics:
     priority: 11
     status: pending
 
-  - slug: diner-comite-de-direction-paris
-    zone: "Dîner de comité de direction à Paris"
-    angle: "comité de direction, conseil d'administration ou dîner clients en entreprise : dîner assis en petit comité, accords mets-vins, service discret"
+  - slug: diner-affaires-clients-paris
+    zone: "Dîner d'affaires avec des clients à Paris"
+    angle: "dîner assis le soir pour recevoir les clients ou les partenaires d'une entreprise, dans les bureaux ou un lieu loué : accords mets-vins par le sommelier, service discret, rythme adapté aux échanges"
     type: occasion
     priority: 11
     status: pending
