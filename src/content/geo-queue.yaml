@@ -13,20 +13,56 @@
 # ============================================================
 
 topics:
+  # ---------- Questions réelles des clients (déc. 2026) ----------
+  - slug: diner-lieu-sans-cuisine-paris
+    zone: "Dîner assis dans un lieu sans cuisine à Paris"
+    angle: "boutique, showroom, bureaux d'entreprise ou galerie sans cuisine équipée : matériel apporté, cuisson et finitions sur induction, vaisselle, verrerie et nappes louées, service à table"
+    type: occasion
+    priority: 12
+    status: pending
+
+  - slug: chef-a-domicile-vins-du-client
+    zone: "Chef à domicile avec vos propres vins"
+    angle: "dîner à domicile construit autour des bouteilles du client : inventaire de la cave, accords mets-vins par le sommelier, mise en température et service des vins"
+    type: chef-prive
+    priority: 12
+    status: pending
+
+  - slug: cocktail-sans-alcool-evenement-paris
+    zone: "Cocktail et réception sans alcool à Paris"
+    angle: "vernissage, lancement ou événement d'entreprise entièrement sans alcool : boissons choisies par le sommelier en accord avec les pièces salées et sucrées"
+    type: occasion
+    priority: 11
+    status: pending
+
+  - slug: diner-comite-de-direction-paris
+    zone: "Dîner de comité de direction à Paris"
+    angle: "comité de direction, conseil d'administration ou dîner clients en entreprise : dîner assis en petit comité, accords mets-vins, service discret"
+    type: occasion
+    priority: 11
+    status: pending
+
+  - slug: diner-noel-entreprise-paris
+    zone: "Dîner de Noël d'entreprise à Paris"
+    angle: "repas de fin d'année d'une équipe en entreprise, dans les bureaux, un appartement ou un lieu loué : menu de fête, service à table, boissons sur devis"
+    type: occasion
+    priority: 10
+    status: pending
+
   # ---------- PARIS — arrondissements (priorité haute) ----------
   - slug: traiteur-paris-16
     zone: "Paris 16e arrondissement"
     angle: "quartier résidentiel haut de gamme, dîners privés, réceptions"
     type: arrondissement
     priority: 10
-    status: pr-review
+    status: published
 
   - slug: traiteur-paris-8
     zone: "Paris 8e arrondissement"
     angle: "siège sociaux, cocktails d'affaires, galas, Champs-Élysées"
     type: arrondissement
     priority: 10
-    status: pr-review
+    status: published
 
   - slug: traiteur-paris-7
     zone: "Paris 7e arrondissement"

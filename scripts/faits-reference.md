@@ -38,6 +38,12 @@ Tout texte publié sur le site doit respecter ces faits. En cas de doute, ne pas
 - Vins conventionnels, en biodynamie et nature ; le critère est que le vin soit bon.
 - Conseil : création de carte des vins (restaurants, bars, hôtels) et conception de cave (particuliers, entreprises), sur devis.
 
+## Situations fréquentes (ajouté le 11/12/2026)
+- Lieu sans cuisine (boutique, showroom, bureaux, galerie) : NOCTA apporte le matériel nécessaire. Une plaque à induction ou un équivalent sur place permet de cuire et de finir les plats ; sans aucun équipement de cuisson, le menu est conçu pour être dressé sur place. Vaisselle, verrerie, nappes et mobilier sont loués et chiffrés dans le devis.
+- Vins du client : Enzo peut construire les accords à partir des bouteilles du client, après un inventaire de sa cave. NOCTA met les vins en température et les sert. NOCTA peut aussi proposer et fournir toute la sélection.
+- Régimes et allergies : chaque convive concerné reçoit une version adaptée du menu (végétarien, allergies), prévue dès le devis.
+- Réceptions sans alcool : NOCTA a déjà réalisé des réceptions entièrement sans alcool, sur plusieurs services.
+
 ## Clients citables
 - Levi's, The Galion Project, Colombus Consulting, Jus Mundi, AA Conseil, Messika, Originator.
 - Boucheron et Biologique Recherche : citables uniquement dans les articles du Journal, jamais en logo ni sur les autres pages.
