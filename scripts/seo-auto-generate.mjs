@@ -46,6 +46,12 @@ const MODEL = "claude-sonnet-4-6";
 // prompt. Aucun prix ni délai n'est écrit en dur ici : pour changer un fait,
 // on modifie ce fichier (et scripts/facts_check.py), pas ce script.
 const FAITS_REFERENCE = readFileSync(path.join(ROOT, "scripts/faits-reference.md"), "utf-8").trim();
+// Les pages GEO ne nomment jamais les clients réservés au Journal :
+// on retire leur ligne des faits envoyés au générateur.
+const FAITS_GEO = FAITS_REFERENCE
+  .split("\n")
+  .filter((ligne) => !/Boucheron|Biologique Recherche/i.test(ligne))
+  .join("\n");
 
 // ============================================================
 // SYSTEM PROMPT — charte éditoriale NOCTA (NON NÉGOCIABLE)
@@ -58,7 +64,7 @@ const SYSTEM_PROMPT = `Tu es le rédacteur interne de NOCTA Catering, traiteur h
 
 Faits de référence à respecter strictement. N'invente aucun prix, délai, client ni chiffre absent de cette liste.
 
-${FAITS_REFERENCE}
+${FAITS_GEO}
 
 RÈGLES ÉDITORIALES NON NÉGOCIABLES :
 
@@ -144,7 +150,7 @@ faq:
 
 ## [H2 — pourquoi NOCTA sur cette zone/occasion]
 
-[Arguments concrets : équipe, sommellerie, sur-mesure, clients similaires qu'on a servis (sans inventer). 1 paragraphe.]
+[Arguments concrets : équipe, sommellerie, types de clients déjà servis, décrits sans les nommer. Ne nomme que les clients de la liste « Clients citables ». 1 paragraphe.]
 
 ## Demande de devis
 
@@ -283,6 +289,7 @@ Schema recommandé : ${topic.type === "commune-92" || topic.type === "arrondisse
 Rappel crucial :
 - JAMAIS "chef étoilé", TOUJOURS "formé en cuisine étoilée".
 - N'invente AUCUN client, AUCUN événement, AUCUNE adresse.
+- Ne nomme aucun client hors de la liste « Clients citables » des faits de référence.
 - Reste sobre, concret, professionnel.
 - Produis UNIQUEMENT le markdown (frontmatter + corps).`;
 
@@ -345,10 +352,31 @@ async function main() {
 
   // 3. Brand-check (excludeId = fichier cible, pour ne pas se comparer à soi-même
   //    si une version précédente du slug existe déjà dans le corpus)
-  const check = await brandCheck(markdown, client, MODEL, `${topic.slug}.md`);
+  let check = await brandCheck(markdown, client, MODEL, `${topic.slug}.md`);
   console.error(`   Brand-check score : ${check.score}/10 — ${check.verdict}`);
   if (check.flags.length) {
     console.error(`   Flags : ${check.flags.join(" | ")}`);
+  }
+
+  // 3bis. Client réservé au Journal (Boucheron, Biologique Recherche) cité
+  //       malgré les consignes : une seule nouvelle génération, même sujet.
+  //       Les flags sont des chaînes (« CLIENT_JOURNAL_ONLY_BOUCHERON… ») ;
+  //       un objet { code } est aussi accepté.
+  const codeFlag = (f) => (typeof f === "string" ? f : String(f?.code ?? ""));
+  if (check.flags.some((f) => codeFlag(f).startsWith("CLIENT_JOURNAL_ONLY"))) {
+    console.error("   Client réservé au Journal détecté : nouvelle génération");
+    try {
+      markdown = await generateDraft(client, topic);
+    } catch (err) {
+      console.error(JSON.stringify({ status: "error", stage: "regenerate", error: String(err) }));
+      process.exit(1);
+    }
+    markdown = injectCtaType(markdown, ctaType);
+    check = await brandCheck(markdown, client, MODEL, `${topic.slug}.md`);
+    console.error(`   Brand-check score (2e génération) : ${check.score}/10 — ${check.verdict}`);
+    if (check.flags.length) {
+      console.error(`   Flags : ${check.flags.join(" | ")}`);
+    }
   }
 
   // 4. Écrit le fichier
