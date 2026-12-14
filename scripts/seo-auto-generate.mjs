@@ -28,7 +28,7 @@
  */
 
 import fs from "node:fs/promises";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
@@ -39,6 +39,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const QUEUE_PATH = path.join(ROOT, "src/content/geo-queue.yaml");
 const OUTPUT_DIR = path.join(ROOT, "src/content/geo");
+const JOURNAL_DIR = path.join(ROOT, "src/content/journal");
+const MAILLAGE_PATH = path.join(ROOT, "src/data/maillage.ts");
 const MODEL = "claude-sonnet-4-6";
 
 // Faits de référence (prix, délais, convives, clients…) : une seule source,
@@ -277,6 +279,126 @@ function injectCtaType(markdown, ctaType) {
 // ============================================================
 // Appel Claude
 // ============================================================
+// ============================================================
+// Maillage interne : écrit l'entrée de la nouvelle page dans
+// src/data/maillage.ts et la fait citer par ses voisines (citee_par).
+// ============================================================
+// Règles du fichier (validées au build par src/pages/traiteur/[slug].astro
+// pour les clés et les slugs ; scripts/seo_check.py pour les liens entrants) :
+//   - 4 voisins par page + 1 article du Journal ;
+//   - chaque page reçoit au moins 3 liens de ses voisines ;
+//   - aucune clé sans page correspondante.
+// Le fichier est lu ligne à ligne, sans eval ni import TypeScript : chaque
+// entrée tient sur une ligne `  "slug": { voisins: [...], article: "..." },`.
+const LIGNE_MAILLAGE = /^\s*"([^"]+)":\s*\{\s*voisins:\s*\[([^\]]*)\],\s*article:\s*"([^"]+)"\s*\},?\s*$/;
+const MIN_LIENS_ENTRANTS = 3;
+
+function slugsDuDossier(dossier) {
+  return new Set(readdirSync(dossier).filter((f) => /\.mdx?$/.test(f)).map((f) => f.replace(/\.mdx?$/, "")));
+}
+
+function lireMaillage(texte) {
+  const lignes = texte.split("\n");
+  const table = new Map(); // slug -> { voisins, article, index }
+  lignes.forEach((ligne, index) => {
+    const m = ligne.match(LIGNE_MAILLAGE);
+    if (!m) return;
+    const voisins = m[2].split(",").map((v) => v.trim().replace(/^"|"$/g, "")).filter(Boolean);
+    table.set(m[1], { voisins, article: m[3], index });
+  });
+  const fin = lignes.findLastIndex((l) => l.trim() === "};");
+  if (fin === -1) throw new Error("src/data/maillage.ts : ligne « }; » finale introuvable.");
+  return { lignes, table, fin };
+}
+
+function ligneMaillage(slug, { voisins, article }) {
+  return `  "${slug}": { voisins: [${voisins.map((v) => `"${v}"`).join(", ")}], article: "${article}" },`;
+}
+
+function liensEntrants(table) {
+  const n = new Map([...table.keys()].map((k) => [k, 0]));
+  for (const { voisins } of table.values()) for (const v of voisins) n.set(v, (n.get(v) ?? 0) + 1);
+  return n;
+}
+
+/**
+ * Ajoute (ou remplace) l'entrée de `topic.slug` dans le maillage, puis la fait
+ * citer par chaque page de `topic.maillage.citee_par`.
+ * Options :
+ *   - ecrire   : true → écrit src/data/maillage.ts ; false → aucun fichier touché ;
+ *   - texte    : contenu de maillage.ts à partir duquel travailler (défaut : le fichier) ;
+ *   - pagesGeo : slugs considérés comme existants dans src/content/geo/ (défaut : le dossier).
+ * Renvoie { texte, table, remplacements }.
+ */
+export function majMaillage(topic, { ecrire = false, texte, pagesGeo } = {}) {
+  const slug = topic.slug;
+  const m = topic.maillage;
+  if (!m) throw new Error(`Le sujet ${slug} n'a pas de bloc maillage dans geo-queue.yaml.`);
+  const voisins = m.voisins ?? [];
+  const citeePar = m.citee_par ?? [];
+  if (voisins.length !== 4) throw new Error(`Le sujet ${slug} doit avoir 4 voisins (il en a ${voisins.length}).`);
+  if (!m.article) throw new Error(`Le sujet ${slug} n'a pas d'article dans son bloc maillage.`);
+
+  // Existence des pages : voisins et citee_par dans src/content/geo/, page
+  // courante comprise ; article dans src/content/journal/.
+  const geo = pagesGeo ?? slugsDuDossier(OUTPUT_DIR);
+  const journal = slugsDuDossier(JOURNAL_DIR);
+  if (!geo.has(slug)) throw new Error(`Maillage : la page « ${slug} » est absente de src/content/geo/.`);
+  for (const v of [...voisins, ...citeePar]) {
+    if (v === slug) throw new Error(`Maillage : « ${slug} » ne peut pas se citer elle-même.`);
+    if (!geo.has(v)) throw new Error(`Maillage : la page « ${v} » (sujet ${slug}) est absente de src/content/geo/.`);
+  }
+  if (!journal.has(m.article)) {
+    throw new Error(`Maillage : l'article « ${m.article} » (sujet ${slug}) est absent de src/content/journal/.`);
+  }
+
+  const { lignes, table, fin } = lireMaillage(texte ?? readFileSync(MAILLAGE_PATH, "utf-8"));
+
+  // 1. Entrée de la nouvelle page : remplacée si elle existe, sinon ajoutée
+  //    juste avant la ligne « }; » finale.
+  const nouvelle = { voisins: [...voisins], article: m.article };
+  if (table.has(slug)) {
+    const { index } = table.get(slug);
+    lignes[index] = ligneMaillage(slug, nouvelle);
+    table.set(slug, { ...nouvelle, index });
+  } else {
+    lignes.splice(fin, 0, ligneMaillage(slug, nouvelle));
+    for (const e of table.values()) if (e.index >= fin) e.index += 1;
+    table.set(slug, { ...nouvelle, index: fin });
+  }
+
+  // 2. La nouvelle page est citée par chaque page de citee_par. On remplace,
+  //    au même rang, le voisin le plus cité parmi ceux qui garderaient au
+  //    moins 3 liens entrants (égalité : le plus loin dans la liste).
+  const remplacements = [];
+  for (const page of citeePar) {
+    const entree = table.get(page);
+    if (!entree) throw new Error(`Maillage : « ${page} » n'a pas d'entrée dans src/data/maillage.ts.`);
+    if (entree.voisins.includes(slug)) continue;
+    const entrants = liensEntrants(table);
+    let rang = -1;
+    entree.voisins.forEach((v, i) => {
+      const n = entrants.get(v) ?? 0;
+      if (n - 1 < MIN_LIENS_ENTRANTS) return;
+      if (rang === -1 || n >= (entrants.get(entree.voisins[rang]) ?? 0)) rang = i;
+    });
+    if (rang === -1) {
+      throw new Error(
+        `Maillage : aucun voisin de « ${page} » ne peut céder sa place à « ${slug} » sans tomber sous ${MIN_LIENS_ENTRANTS} liens entrants.`,
+      );
+    }
+    const ancien = entree.voisins[rang];
+    entree.voisins[rang] = slug;
+    lignes[entree.index] = ligneMaillage(page, entree);
+    remplacements.push({ page, nouvelle: slug, ancien });
+    console.error(`maillage : ${page} cite désormais ${slug} à la place de ${ancien}`);
+  }
+
+  const resultat = lignes.join("\n");
+  if (ecrire) writeFileSync(MAILLAGE_PATH, resultat, "utf-8");
+  return { texte: resultat, table, remplacements };
+}
+
 async function generateDraft(client, topic) {
   const userPrompt = `Rédige la page GEO suivante en respectant STRICTEMENT la charte éditoriale NOCTA.
 
@@ -385,6 +507,15 @@ async function main() {
   await fs.writeFile(outPath, markdown, "utf-8");
   console.error(`   → ${path.relative(ROOT, outPath)}`);
 
+  // 4bis. Maillage interne : entrée de la page + citation chez 3 voisines.
+  //       Sans cela, le build échoue (cf. src/pages/traiteur/[slug].astro).
+  try {
+    majMaillage(topic, { ecrire: true });
+  } catch (err) {
+    console.error(JSON.stringify({ status: "error", stage: "maillage", error: String(err.message ?? err) }));
+    process.exit(1);
+  }
+
   // 5. Met à jour la queue.
   // Avant : une note >= 8 (verdict "auto-publish") publiait directement sur main.
   // Désormais toute page passe par une PR relue à la main : le statut est
@@ -423,6 +554,44 @@ if (process.argv.includes("--test-cta")) {
   ];
   console.table(cases.map((c) => ({ slug: c.slug, type: c.type, ctaType: inferCtaType(c) })));
   process.exit(0);
+}
+
+// ============================================================
+// Test du maillage (zéro appel API, aucun fichier modifié)
+// Usage : node scripts/seo-auto-generate.mjs --test-maillage
+// Applique majMaillage en mémoire, à la suite, aux sujets `pending` dans
+// l'ordre de la file, puis vérifie les trois règles de maillage.ts.
+// ============================================================
+if (process.argv.includes("--test-maillage")) {
+  const file = YAML.parse(readFileSync(QUEUE_PATH, "utf-8"));
+  const pending = file.topics.filter((t) => t.status === "pending");
+  const pagesGeo = slugsDuDossier(OUTPUT_DIR);
+  let texte = readFileSync(MAILLAGE_PATH, "utf-8");
+  let total = 0;
+  let echec = false;
+  try {
+    for (const topic of pending) {
+      pagesGeo.add(topic.slug); // page simulée : considérée comme existante
+      console.error(`→ ${topic.slug}`);
+      const r = majMaillage(topic, { ecrire: false, texte, pagesGeo });
+      texte = r.texte;
+      total += r.remplacements.length;
+    }
+  } catch (err) {
+    console.error(`ÉCHEC : ${err.message}`);
+    process.exit(1);
+  }
+  const { table } = lireMaillage(texte);
+  const entrants = liensEntrants(table);
+  const pasQuatre = [...table].filter(([, e]) => e.voisins.length !== 4).map(([k]) => k);
+  const tropPeu = [...entrants].filter(([, n]) => n < MIN_LIENS_ENTRANTS).map(([k, n]) => `${k} (${n})`);
+  const orphelines = [...table.keys()].filter((k) => !pagesGeo.has(k));
+  console.log(`\n${total} remplacement(s) pour ${pending.length} sujet(s), ${table.size} entrées au total.`);
+  console.log(`4 voisins par page          : ${pasQuatre.length ? "ÉCHEC " + pasQuatre.join(", ") : "OK"}`);
+  console.log(`≥ ${MIN_LIENS_ENTRANTS} liens entrants par page : ${tropPeu.length ? "ÉCHEC " + tropPeu.join(", ") : "OK"}`);
+  console.log(`aucune clé orpheline        : ${orphelines.length ? "ÉCHEC " + orphelines.join(", ") : "OK"}`);
+  echec = pasQuatre.length + tropPeu.length + orphelines.length > 0;
+  process.exit(echec ? 1 : 0);
 }
 
 main().catch((err) => {
