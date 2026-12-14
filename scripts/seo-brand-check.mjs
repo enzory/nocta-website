@@ -143,7 +143,7 @@ const AUTHORIZED_CLIENTS = [
   "Galion Project",
   "Galion",
   "Columbus Consulting",
-  "Colombus",
+  "Columbus",
   "Jus Mundi",
   "AA Conseil",
   "Messika",
