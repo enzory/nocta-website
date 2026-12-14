@@ -16,58 +16,118 @@ topics:
   # ---------- Questions réelles des clients (déc. 2026) ----------
   - slug: diner-lieu-sans-cuisine-paris
     zone: "Dîner assis dans un lieu sans cuisine à Paris"
-    angle: "boutique, showroom, bureaux d'entreprise ou galerie sans cuisine équipée : matériel apporté, cuisson et finitions sur induction, vaisselle, verrerie et nappes louées, service à table"
+    angle: "boutique, showroom, bureaux d'entreprise ou galerie sans cuisine équipée
+      : matériel apporté, cuisson et finitions sur induction, vaisselle,
+      verrerie et nappes louées, service à table"
     type: occasion
     priority: 12
-    status: pending
+    status: pr-review
     maillage:
-      voisins: [traiteur-inauguration-paris, traiteur-vernissage-paris, traiteur-cocktail-entreprise-paris, traiteur-paris-8]
+      voisins:
+        [
+          traiteur-inauguration-paris,
+          traiteur-vernissage-paris,
+          traiteur-cocktail-entreprise-paris,
+          traiteur-paris-8
+        ]
       article: diner-entreprise-bureaux-paris
-      citee_par: [traiteur-inauguration-paris, traiteur-vernissage-paris, traiteur-seminaire-paris]
+      citee_par:
+        [
+          traiteur-inauguration-paris,
+          traiteur-vernissage-paris,
+          traiteur-seminaire-paris
+        ]
 
   - slug: chef-a-domicile-vins-du-client
     zone: "Chef à domicile avec vos propres vins"
-    angle: "dîner à domicile construit autour des bouteilles du client : inventaire de la cave, accords mets-vins par le sommelier, mise en température et service des vins"
+    angle: "dîner à domicile construit autour des bouteilles du client : inventaire
+      de la cave, accords mets-vins par le sommelier, mise en température et
+      service des vins"
     type: chef-prive
     priority: 12
     status: pending
     maillage:
-      voisins: [chef-prive-paris-16, chef-prive-neuilly-sur-seine, chef-prive-paris-7, traiteur-fiancailles-paris]
+      voisins:
+        [
+          chef-prive-paris-16,
+          chef-prive-neuilly-sur-seine,
+          chef-prive-paris-7,
+          traiteur-fiancailles-paris
+        ]
       article: sommelier-evenement
-      citee_par: [chef-prive-paris-8, chef-prive-boulogne-billancourt, traiteur-anniversaire-paris]
+      citee_par:
+        [
+          chef-prive-paris-8,
+          chef-prive-boulogne-billancourt,
+          traiteur-anniversaire-paris
+        ]
 
   - slug: cocktail-sans-alcool-evenement-paris
     zone: "Cocktail et réception sans alcool à Paris"
-    angle: "vernissage, lancement ou événement d'entreprise entièrement sans alcool : boissons choisies par le sommelier en accord avec les pièces salées et sucrées"
+    angle: "vernissage, lancement ou événement d'entreprise entièrement sans alcool
+      : boissons choisies par le sommelier en accord avec les pièces salées et
+      sucrées"
     type: occasion
     priority: 11
     status: pending
     maillage:
-      voisins: [traiteur-vernissage-paris, traiteur-inauguration-paris, traiteur-cocktail-entreprise-paris, traiteur-depart-retraite-paris]
+      voisins:
+        [
+          traiteur-vernissage-paris,
+          traiteur-inauguration-paris,
+          traiteur-cocktail-entreprise-paris,
+          traiteur-depart-retraite-paris
+        ]
       article: cocktail-dinatoire-traiteur-paris
-      citee_par: [traiteur-cocktail-entreprise-paris, traiteur-depart-retraite-paris, traiteur-vernissage-paris]
+      citee_par:
+        [
+          traiteur-cocktail-entreprise-paris,
+          traiteur-depart-retraite-paris,
+          traiteur-vernissage-paris
+        ]
 
   - slug: diner-affaires-clients-paris
     zone: "Dîner d'affaires avec des clients à Paris"
-    angle: "dîner assis le soir pour recevoir les clients ou les partenaires d'une entreprise, dans les bureaux ou un lieu loué : accords mets-vins par le sommelier, service discret, rythme adapté aux échanges"
+    angle: "dîner assis le soir pour recevoir les clients ou les partenaires d'une
+      entreprise, dans les bureaux ou un lieu loué : accords mets-vins par le
+      sommelier, service discret, rythme adapté aux échanges"
     type: occasion
     priority: 11
     status: pending
     maillage:
-      voisins: [traiteur-seminaire-paris, traiteur-paris-8, traiteur-courbevoie-la-defense, chef-prive-paris-8]
+      voisins:
+        [
+          traiteur-seminaire-paris,
+          traiteur-paris-8,
+          traiteur-courbevoie-la-defense,
+          chef-prive-paris-8
+        ]
       article: diner-entreprise-bureaux-paris
-      citee_par: [traiteur-paris-8, traiteur-courbevoie-la-defense, traiteur-seminaire-paris]
+      citee_par: [ traiteur-paris-8, traiteur-courbevoie-la-defense, traiteur-seminaire-paris ]
 
   - slug: diner-noel-entreprise-paris
     zone: "Dîner de Noël d'entreprise à Paris"
-    angle: "repas de fin d'année d'une équipe en entreprise, dans les bureaux, un appartement ou un lieu loué : menu de fête, service à table, boissons sur devis"
+    angle: "repas de fin d'année d'une équipe en entreprise, dans les bureaux, un
+      appartement ou un lieu loué : menu de fête, service à table, boissons sur
+      devis"
     type: occasion
     priority: 10
     status: pending
     maillage:
-      voisins: [traiteur-seminaire-paris, traiteur-depart-retraite-paris, traiteur-cocktail-entreprise-paris, traiteur-courbevoie-la-defense]
+      voisins:
+        [
+          traiteur-seminaire-paris,
+          traiteur-depart-retraite-paris,
+          traiteur-cocktail-entreprise-paris,
+          traiteur-courbevoie-la-defense
+        ]
       article: diner-entreprise-bureaux-paris
-      citee_par: [traiteur-depart-retraite-paris, traiteur-cocktail-entreprise-paris, traiteur-puteaux]
+      citee_par:
+        [
+          traiteur-depart-retraite-paris,
+          traiteur-cocktail-entreprise-paris,
+          traiteur-puteaux
+        ]
 
   # ---------- PARIS — arrondissements (priorité haute) ----------
   - slug: traiteur-paris-16
