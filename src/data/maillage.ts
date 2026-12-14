@@ -32,7 +32,8 @@ export const maillage: Record<string, { voisins: string[]; article: string }> = 
   "traiteur-fiancailles-paris": { voisins: ["traiteur-anniversaire-paris", "traiteur-bapteme-paris", "traiteur-cremaillere-paris", "chef-prive-neuilly-sur-seine"], article: "sommelier-evenement" },
   "traiteur-cocktail-entreprise-paris": { voisins: ["traiteur-seminaire-paris", "traiteur-inauguration-paris", "traiteur-vernissage-paris", "traiteur-courbevoie-la-defense"], article: "cocktail-dinatoire-traiteur-paris" },
   "traiteur-depart-retraite-paris": { voisins: ["traiteur-cocktail-entreprise-paris", "traiteur-seminaire-paris", "traiteur-inauguration-paris", "traiteur-vernissage-paris"], article: "buffet-entreprise-paris-livraison-hebdomadaire" },
-  "traiteur-inauguration-paris": { voisins: ["traiteur-vernissage-paris", "traiteur-cocktail-entreprise-paris", "traiteur-depart-retraite-paris", "traiteur-seminaire-paris"], article: "cocktail-dinatoire-traiteur-paris" },
-  "traiteur-seminaire-paris": { voisins: ["traiteur-cocktail-entreprise-paris", "traiteur-depart-retraite-paris", "traiteur-inauguration-paris", "traiteur-courbevoie-la-defense"], article: "diner-entreprise-bureaux-paris" },
-  "traiteur-vernissage-paris": { voisins: ["traiteur-inauguration-paris", "traiteur-cocktail-entreprise-paris", "traiteur-depart-retraite-paris", "traiteur-seminaire-paris"], article: "sommelier-evenement" },
+  "traiteur-inauguration-paris": { voisins: ["traiteur-vernissage-paris", "diner-lieu-sans-cuisine-paris", "traiteur-depart-retraite-paris", "traiteur-seminaire-paris"], article: "cocktail-dinatoire-traiteur-paris" },
+  "traiteur-seminaire-paris": { voisins: ["traiteur-cocktail-entreprise-paris", "traiteur-depart-retraite-paris", "traiteur-inauguration-paris", "diner-lieu-sans-cuisine-paris"], article: "diner-entreprise-bureaux-paris" },
+  "traiteur-vernissage-paris": { voisins: ["traiteur-inauguration-paris", "traiteur-cocktail-entreprise-paris", "traiteur-depart-retraite-paris", "diner-lieu-sans-cuisine-paris"], article: "sommelier-evenement" },
+  "diner-lieu-sans-cuisine-paris": { voisins: ["traiteur-inauguration-paris", "traiteur-vernissage-paris", "traiteur-cocktail-entreprise-paris", "traiteur-paris-8"], article: "diner-entreprise-bureaux-paris" },
 };
