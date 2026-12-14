@@ -15,7 +15,7 @@ faq:
   - question: "Quel délai faut-il prévoir pour organiser un dîner dans un showroom ou des bureaux ?"
     answer: "NOCTA peut intervenir dès 24 heures à l'avance selon disponibilité. Pour un dîner servi dans un lieu sans cuisine, nous conseillons de nous contacter au moins une semaine avant. Pour un événement dans les 48 heures, appelez directement le 06 50 01 16 16."
   - question: "La vaisselle et le mobilier sont-ils inclus dans la prestation ?"
-    answer: "Non. Le mobilier et le matériel ne sont jamais inclus par défaut. Si le lieu n'en dispose pas, leur location est chiffrée dans le devis — tables, chaises, vaisselle, verrerie et nappes."
+    answer: "Ils ne sont pas inclus par défaut. Si le lieu n'en dispose pas, leur location (tables, chaises, vaisselle, verrerie, nappes) est chiffrée dans le devis, poste par poste."
 ---
 
 ## Organiser un dîner assis dans un lieu sans cuisine à Paris
@@ -43,15 +43,13 @@ Lorsque le lieu ne dispose ni de cuisine ni de mobilier, NOCTA arrive avec le ma
 
 La logistique de livraison à Paris suppose d'anticiper les contraintes d'accès propres au lieu : heure de livraison des quais, dimensions du monte-charge, couloir de passage pour le matériel, disponibilité du parking ou d'une zone de dépose. Ces informations sont recueillies lors de l'échange préalable au devis, pour éviter toute mauvaise surprise le jour J.
 
-Pour les réceptions sans alcool, NOCTA a déjà réalisé des dîners sur plusieurs services entièrement sans alcool, avec des accords construits autour d'eaux, de jus et d'infusions.
-
 Les régimes alimentaires et les allergies sont pris en compte dès le devis : chaque convive concerné reçoit une version adaptée du menu — végétarienne ou sans allergène — préparée au même niveau que le reste de la table.
 
 ## Pourquoi confier ce type de prestation à NOCTA
 
 Transformer un showroom ou des bureaux en salle à manger fonctionnelle suppose une coordination entre la cuisine, le service et la logistique du lieu. Hugo Vinatier adapte le menu à ce que le lieu permet de faire : cuisson partielle sur induction, dressage à l'envoi, nombre de services ajusté à la durée de la soirée. Enzo Ryon assure la sommellerie et la coordination du service en salle.
 
-Parmi les clients que NOCTA a déjà accompagnés figurent Levi's, Messika, The Galion Project, Jus Mundi et Columbus Consulting — des entreprises habituées à organiser des réceptions dans des lieux qui ne sont pas des restaurants.
+NOCTA a notamment travaillé pour Levi's, Messika, The Galion Project, Jus Mundi et Columbus Consulting.
 
 Le devis répond à toute demande sous 24 à 48 heures. Pour un événement prévu dans les 48 heures, il est préférable d'appeler directement au 06 50 01 16 16.
 

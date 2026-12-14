@@ -9,7 +9,7 @@ readTime: 8
 
 Un traiteur à Paris coûte à partir de 54 € HT par personne, selon le format choisi. Pour un dîner privé avec chef et service, comptez au minimum 77 € TTC par personne : c’est un prix plancher, le prix final dépend du menu défini avec vous. Un cocktail est à partir de 54 € HT par personne, sur une base de 12 pièces. Chez NOCTA, les prix sont indiqués HT pour les entreprises et TTC pour les particuliers. Le minimum de commande est de 500 € HT pour les entreprises, 550 € TTC pour les particuliers, sans minimum de convives : un dîner reste accessible dès quelques convives, selon le menu.
 
-Ces chiffres viennent de notre expérience sur plus de 50 événements réalisés à Paris et en Île-de-France, pour des particuliers comme pour des entreprises (Levi’s, The Galion Project, Jus Mundi, Colombus Consulting, entre autres). Voici le détail par format.
+Ces chiffres viennent de notre expérience sur plus de 50 événements réalisés à Paris et en Île-de-France, pour des particuliers comme pour des entreprises (Levi’s, The Galion Project, Jus Mundi, Columbus Consulting, entre autres). Voici le détail par format.
 
 ## Dîner privé avec chef à domicile : dès 77 € TTC par personne, prix minimum
 
