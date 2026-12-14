@@ -142,7 +142,7 @@ const AUTHORIZED_CLIENTS = [
   "The Galion Project",
   "Galion Project",
   "Galion",
-  "Colombus Consulting",
+  "Columbus Consulting",
   "Colombus",
   "Jus Mundi",
   "AA Conseil",
@@ -260,7 +260,7 @@ function checkDuplication(markdown, excludeId) {
 
 const SCORING_PROMPT = `Tu es l'éditeur en chef de NOCTA Catering. Ton job : valider ou rejeter un contenu SEO avant publication.
 
-NOCTA est un traiteur HAUT DE GAMME parisien. Clients citables : Levi's, The Galion Project, Colombus Consulting, Jus Mundi, AA Conseil, Messika, Originator. Aucun autre client ne peut être cité dans ce contenu.
+NOCTA est un traiteur HAUT DE GAMME parisien. Clients citables : Levi's, The Galion Project, Columbus Consulting, Jus Mundi, AA Conseil, Messika, Originator. Aucun autre client ne peut être cité dans ce contenu.
 
 Règles éditoriales NOCTA :
 - Jamais "chef étoilé" → "formé en cuisine étoilée"
