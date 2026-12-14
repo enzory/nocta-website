@@ -20,6 +20,10 @@ topics:
     type: occasion
     priority: 12
     status: pending
+    maillage:
+      voisins: [traiteur-inauguration-paris, traiteur-vernissage-paris, traiteur-cocktail-entreprise-paris, traiteur-paris-8]
+      article: diner-entreprise-bureaux-paris
+      citee_par: [traiteur-inauguration-paris, traiteur-vernissage-paris, traiteur-seminaire-paris]
 
   - slug: chef-a-domicile-vins-du-client
     zone: "Chef à domicile avec vos propres vins"
@@ -27,6 +31,10 @@ topics:
     type: chef-prive
     priority: 12
     status: pending
+    maillage:
+      voisins: [chef-prive-paris-16, chef-prive-neuilly-sur-seine, chef-prive-paris-7, traiteur-fiancailles-paris]
+      article: sommelier-evenement
+      citee_par: [chef-prive-paris-8, chef-prive-boulogne-billancourt, traiteur-anniversaire-paris]
 
   - slug: cocktail-sans-alcool-evenement-paris
     zone: "Cocktail et réception sans alcool à Paris"
@@ -34,6 +42,10 @@ topics:
     type: occasion
     priority: 11
     status: pending
+    maillage:
+      voisins: [traiteur-vernissage-paris, traiteur-inauguration-paris, traiteur-cocktail-entreprise-paris, traiteur-depart-retraite-paris]
+      article: cocktail-dinatoire-traiteur-paris
+      citee_par: [traiteur-cocktail-entreprise-paris, traiteur-depart-retraite-paris, traiteur-vernissage-paris]
 
   - slug: diner-affaires-clients-paris
     zone: "Dîner d'affaires avec des clients à Paris"
@@ -41,6 +53,10 @@ topics:
     type: occasion
     priority: 11
     status: pending
+    maillage:
+      voisins: [traiteur-seminaire-paris, traiteur-paris-8, traiteur-courbevoie-la-defense, chef-prive-paris-8]
+      article: diner-entreprise-bureaux-paris
+      citee_par: [traiteur-paris-8, traiteur-courbevoie-la-defense, traiteur-seminaire-paris]
 
   - slug: diner-noel-entreprise-paris
     zone: "Dîner de Noël d'entreprise à Paris"
@@ -48,6 +64,10 @@ topics:
     type: occasion
     priority: 10
     status: pending
+    maillage:
+      voisins: [traiteur-seminaire-paris, traiteur-depart-retraite-paris, traiteur-cocktail-entreprise-paris, traiteur-courbevoie-la-defense]
+      article: diner-entreprise-bureaux-paris
+      citee_par: [traiteur-depart-retraite-paris, traiteur-cocktail-entreprise-paris, traiteur-puteaux]
 
   # ---------- PARIS — arrondissements (priorité haute) ----------
   - slug: traiteur-paris-16
