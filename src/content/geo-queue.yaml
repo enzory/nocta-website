@@ -45,7 +45,7 @@ topics:
       service des vins"
     type: chef-prive
     priority: 12
-    status: pending
+    status: pr-review
     maillage:
       voisins:
         [
