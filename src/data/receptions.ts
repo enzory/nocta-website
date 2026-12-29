@@ -129,19 +129,28 @@ export const receptions: Reception[] = [
         intro: 'Deux par personne, à l’arrivée.',
         plats: [
           { plat: 'Gougère au comté' },
-          { plat: 'Endive, houmous, noix', variante: 'Pour le convive végétarien : betterave, crème de betterave au sésame' },
+          { plat: 'Endive, houmous, noix', variante: 'En version végétarienne : betterave, crème de betterave au sésame' },
         ],
       },
       {
-        // Le sabayon et la pavlova servis à la table contenaient du lait ; une
-        // seule assiette a été adaptée. Ne pas écrire « sans lait » à côté.
         titre: 'Le menu',
         plats: [
-          { temps: 'Entrée', plat: 'Œuf parfait', detail: 'Girolles, sabayon balsamique', note: 'une assiette adaptée' },
-          { temps: 'Plat', plat: 'Magret de canard', detail: 'Sauce cassis, légumes d’automne', variante: 'Pour le convive végétarien : betterave rôtie, sauce cassis, légumes d’automne' },
-          { temps: 'Dessert', plat: 'Pavlova saveur Tatin', note: 'une assiette adaptée' },
+          { temps: 'Entrée', plat: 'Œuf parfait', detail: 'Girolles, sabayon balsamique' },
+          { temps: 'Plat', plat: 'Magret de canard', detail: 'Sauce cassis, légumes d’automne' },
+          { temps: 'Dessert', plat: 'Pavlova saveur Tatin' },
         ],
-        texte: 'Le menu a été arrêté trois jours avant le dîner, puis l’entrée et le dessert ont été repris pour l’allergie au lait d’un convive.',
+      },
+      {
+        // Le sabayon et la pavlova du menu contenaient du lait : ne pas écrire
+        // « sans lait » à côté. L'allergie est dite une seule fois sur la page.
+        titre: 'Les assiettes adaptées',
+        intro: 'Trois convives sur quatorze avaient besoin d’autre chose : aucun ne mangeait de viande, deux ne mangeaient pas non plus de produits de la mer, et le troisième avait une allergie au lait.',
+        plats: [
+          { temps: 'Entrée', plat: 'Poireau étuvé', detail: 'Champignons, œuf parfait, pain brûlé', note: 'pour un convive' },
+          { temps: 'Plat', plat: 'Betterave rôtie', detail: 'Sauce cassis, légumes d’automne', note: 'pour les trois' },
+          { temps: 'Dessert', plat: 'Pavlova, yaourt coco, poire pochée', note: 'pour un convive' },
+        ],
+        texte: 'Pour le reste, ils ont mangé comme toute la table. Un autre convive ne mangeait pas de porc : le menu lui convenait tel quel.',
       },
       {
         titre: 'Les vins',
