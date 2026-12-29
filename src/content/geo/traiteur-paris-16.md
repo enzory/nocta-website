@@ -26,7 +26,7 @@ faq:
   - question: "Pouvez-vous servir mes propres vins ?"
     answer: "Oui. Si vous avez une cave, notre sommelier travaille avec vous en amont pour proposer un accord par plat. Sinon, nous proposons une sélection."
   - question: "Combien coûte un dîner de famille pour 25 personnes dans le 16e ?"
-    answer: "Le tarif dépend du menu, du nombre de plats et du choix des vins. Pour un dîner servi à table, comptez à partir de quelques dizaines d’euros par personne hors vins. Devis sur demande."
+    answer: "Le tarif dépend du menu, du nombre de plats et du choix des vins. Pour un dîner servi à table, comptez au minimum 77 € TTC par personne, chef et service compris ; les vins sont détaillés dans le devis."
 ---
 
 NOCTA est un traiteur événementiel basé à Courbevoie. Nous accompagnons régulièrement les familles du 16e arrondissement pour leurs grandes occasions : Noëls, anniversaires marquants, célébrations qui rassemblent les générations autour d’une table.
@@ -69,4 +69,4 @@ Nous arrivons en amont du service, nous mettons en place dans la cuisine et la s
 
 ## Tarifs et conditions
 
-Le minimum de commande est de **500 € HT pour les entreprises, 550 € TTC pour les particuliers**, sans minimum de convives. Pour les dîners servis à table, comptez à partir de quelques dizaines d’euros par personne hors vins. Chaque devis est établi après un échange pour comprendre votre contexte.
+Le minimum de commande est de **500 € HT pour les entreprises, 550 € TTC pour les particuliers**, sans minimum de convives. Pour les dîners privés servis à table, comptez au minimum 77 € TTC par personne, chef et service compris ; les vins sont détaillés dans le devis. Chaque devis est établi après un échange pour comprendre votre contexte.

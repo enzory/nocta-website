@@ -41,7 +41,7 @@ Le rangement et le nettoyage sont faits dans la foulée. La cuisine est rendue p
 
 Pour un chef privé à domicile chez NOCTA, comptez au minimum 77 € TTC par personne, sans plafond. C’est un prix plancher : le prix final dépend du menu défini avec vous. Ce tarif inclut tout : la conception du menu, les courses et produits, la préparation sur place, le service à table avec sommelier, et le nettoyage complet.
 
-Un dîner en 3 temps avec des produits de saison se situe autour de 70 à 80 € par personne. Un menu en 5 temps avec des produits d’exception — Saint-Jacques, ris de veau, truffe selon la saison — dépasse 150 € par personne.
+Un dîner en 3 temps avec des produits de saison se situe autour de 77 à 88 € TTC par personne. Un menu en 5 temps avec des produits d’exception — Saint-Jacques, ris de veau, truffe selon la saison — dépasse 150 € par personne.
 
 Le minimum de commande est de 550 € TTC, sans minimum de convives. Un dîner pour 6 personnes à 95 € TTC par personne est tout à fait réalisable.
 

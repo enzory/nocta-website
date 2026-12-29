@@ -27,7 +27,7 @@ faq:
   - question: "Comment se passe la coordination avec mon personnel de maison ?"
     answer: "Nous prenons contact en amont pour comprendre les codes de la maison (tenue, circulation, gestion du débarrassage) et nous coordonner avec votre équipe le jour J."
   - question: "Combien coûte un dîner privé pour 16 personnes à Neuilly ?"
-    answer: "Le tarif dépend du nombre de plats, du niveau de prestation, et du choix des vins. Pour un dîner servi à table avec accords mets-vins, comptez à partir de quelques dizaines d’euros par personne hors vins. Devis sur demande après un premier échange."
+    answer: "Le tarif dépend du nombre de plats, du niveau de prestation, et du choix des vins. Pour un dîner servi à table, comptez au minimum 77 € TTC par personne, chef et service compris ; les vins sont détaillés dans le devis, établi après un premier échange."
 ---
 
 NOCTA est un traiteur événementiel basé à Courbevoie, à dix minutes de Neuilly-sur-Seine. Nous intervenons régulièrement dans les hôtels particuliers, les grands appartements et les résidences privées de Neuilly et des communes voisines de l’ouest parisien.
@@ -76,4 +76,4 @@ C’est ce que beaucoup de nos clients à Neuilly nous demandent en premier — 
 
 ## Tarifs et conditions
 
-Le minimum de commande est de **500 € HT pour les entreprises, 550 € TTC pour les particuliers**, sans minimum de convives. Pour les dîners servis à table avec accords mets-vins, comptez à partir de quelques dizaines d’euros par personne hors vins (les vins peuvent venir de votre cave ou d’une sélection que nous proposons). Chaque devis est établi après un échange.
+Le minimum de commande est de **500 € HT pour les entreprises, 550 € TTC pour les particuliers**, sans minimum de convives. Pour les dîners privés servis à table, comptez au minimum 77 € TTC par personne, chef et service compris ; les vins, issus de votre cave ou d’une sélection que nous proposons, sont détaillés dans le devis. Chaque devis est établi après un échange.
