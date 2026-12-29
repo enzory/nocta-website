@@ -15,6 +15,7 @@ Faits de référence (validés par Enzo le 06/10/2026, complétés le 07/10/2026
   - Réservation : possible dès 24 heures à l'avance, selon disponibilité
     (une semaine conseillée pour les dîners servis et les événements de plus de 50 personnes)
   - Réponse aux demandes de devis : sous 24 à 48 h (urgences : par téléphone) (17/11/2026)
+  - Événements réalisés : plus de 70 (au moins 73 : 20 en 2025 + 53 en 2026) (29/12/2026)
   - Règle éditoriale : jamais « chef étoilé » (toujours « formé en cuisine étoilée »)
 
 Usage :
@@ -84,6 +85,19 @@ FORBIDDEN = [
      "prix Private en HT (référence : au minimum 77 € TTC par personne, chef et service compris)"),
     (r"\b77\s?€(?!\s?TTC)", "prix Private sans « TTC » (référence : au minimum 77 € TTC par personne)"),
     (r"\b550\s?€(?!\s?TTC)", "minimum de commande particuliers sans « TTC » (référence : 550 € TTC)"),
+    # Prix Private flou : « quelques dizaines d'euros par personne » laisse croire à
+    # moins de 77 €. On ne bloque que près d'un mot de prix Private, dans la même phrase.
+    (r"\bdizaines?\s+d\s?(?:[’']|e\s)\s?euros[^.;]{0,80}\b(?:personne|convive|tête|chef|vins)"
+     r"|\b(?:dîners?|chef|Private|convives?|personne)\b[^.;]{0,120}\bdizaines?\s+d\s?(?:[’']|e\s)\s?euros",
+     "prix Private flou (référence : au minimum 77 € TTC par personne, chef et service compris)"),
+    # Nombre d'événements réalisés : au moins 73 (20 en 2025 + 53 en 2026), on écrit « plus de 70 ».
+    # Bloque « plus de 50 événements », « 50+ événements », « 50 événements réalisés »,
+    # « une cinquantaine d'événements ». Ne vise pas « événements de plus de 50 personnes ».
+    (r"(?:plus de|\+ de|près de|environ)\s+[1-6]?\d\s+(?:événements|prestations|réceptions)\b"
+     r"|(?<!\d)(?<!\d\s)[1-6]?\d\s?\+\s*(?:événements|prestations|réceptions)\b"
+     r"|(?<!\d)(?<!\d\s)[1-6]?\d\s+(?:événements|prestations|réceptions)\s+(?:déjà\s+)?(?:réalisé|organisé|servi)e?s"
+     r"|\b(?:vingtaine|trentaine|quarantaine|cinquantaine|soixantaine)\s+d(?:[’']|e\s)\s?(?:événements|prestations|réceptions)",
+     "nombre d'événements obsolète (référence : plus de 70 événements réalisés)"),
 ]
 
 # Noms de clients autorisés seulement dans les articles du Journal.

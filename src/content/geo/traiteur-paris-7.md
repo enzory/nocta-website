@@ -26,7 +26,7 @@ faq:
   - question: "Faites-vous les anniversaires et fiançailles ?"
     answer: "Oui. Ces formats représentent une part importante de notre activité Private, et nous les adaptons au caractère de l’événement."
   - question: "Combien coûte un dîner privé pour 12 personnes dans le 7e ?"
-    answer: "Le tarif dépend du nombre de plats, du niveau de prestation et du choix des vins. Pour un dîner servi à table avec accords mets-vins, comptez à partir de quelques dizaines d’euros par personne hors vins. Devis sur demande."
+    answer: "Le tarif dépend du nombre de plats, du niveau de prestation et du choix des vins. Pour un dîner servi à table, comptez au minimum 77 € TTC par personne, chef et service compris ; les vins sont détaillés dans le devis."
 ---
 
 NOCTA est un traiteur événementiel basé à Courbevoie. Nous nous déplaçons sur tout Paris pour les réceptions privées et les dîners servis à domicile, et particulièrement dans les arrondissements où la culture du recevoir tient une place importante — le 7e en fait partie.

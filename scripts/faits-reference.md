@@ -8,6 +8,7 @@ Tout texte publié sur le site doit respecter ces faits. En cas de doute, ne pas
 - Offres : NOCTA Private (dîners privés, chef à domicile), NOCTA Corporate (cocktails, dîners de direction, galas, buffets), NOCTA Signature (expériences sur-mesure : cuisine, vins et scénographie pensés ensemble), sommellerie et accords mets-vins.
 - Cuisine : Hugo Vinatier, formé en cuisine étoilée. Ne jamais écrire « chef étoilé ».
 - Sommellerie et service : Enzo Ryon, sommelier et cofondateur.
+- Événements réalisés : « Plus de 70 événements réalisés » (au moins 73 : 20 prestations en 2025 + 53 en 2026 ; Enzo, 29/12/2026).
 - Zones : Paris, La Défense, Hauts-de-Seine (Neuilly, Levallois, Puteaux, Boulogne), partout en France sur demande.
 
 ## Prix
