@@ -11,11 +11,13 @@
 # Flux :
 #   1. Checkout repo
 #   2. Setup Node 20 + install deps (@anthropic-ai/sdk, yaml)
-#   3. Run scripts/seo-auto-generate.mjs
-#   4. Garde-fou : build du site + scripts/facts_check.py. Si une page contredit
-#      les faits de référence, le job échoue ici et RIEN n'est publié.
+#   3. Run scripts/seo-auto-generate.mjs (page + entrée dans src/data/maillage.ts)
+#   4. Garde-fou : build du site + scripts/facts_check.py, sortie dans /tmp/verif.log.
+#      En cas d'échec, la page n'est PAS jetée : l'étape suivante ouvre quand même
+#      une PR, en brouillon et marquée [BLOQUÉ], avec l'erreur dans sa description.
 #   5. Crée une branche + une PR, QUELLE QUE SOIT la note du brand-check :
 #      plus aucun commit direct sur main. La note figure dans le titre de la PR.
+#      Si la vérification a échoué, le job finit en rouge (dernière étape).
 #   6. Si status == "empty-queue" ou "error" → log, pas de commit
 #
 # Secrets requis (Settings → Secrets and variables → Actions) :
@@ -80,14 +82,18 @@ jobs:
 
       # ---------- Garde-fou : cohérence des faits AVANT toute publication ----------
       # Ne tourne que si une page a été générée. facts_check.py lit dist/ et sort en
-      # erreur s'il trouve un fait contredit (prix, délai, plateaux-repas…) : l'étape
-      # échoue, les étapes de commit / push / PR ci-dessous sont sautées.
+      # erreur s'il trouve un fait contredit (prix, délai, plateaux-repas…).
+      # continue-on-error : un échec ne jette plus la page (elle a coûté une
+      # génération). La PR est ouverte en brouillon, marquée [BLOQUÉ], avec la fin
+      # de /tmp/verif.log ; la dernière étape remet le job en échec.
       - name: Vérification des faits (build + facts_check)
+        id: verif
         if: steps.gen.outputs.status == 'pr-review'
+        continue-on-error: true
         run: |
+          set -o pipefail
           pip install requests beautifulsoup4
-          npm run build
-          python3 scripts/facts_check.py
+          { npm run build && python3 scripts/facts_check.py; } 2>&1 | tee /tmp/verif.log
 
       - name: Configure git
         if: steps.gen.outputs.status == 'pr-review'
@@ -106,20 +112,32 @@ jobs:
         run: |
           BRANCH="seo/auto-${{ steps.gen.outputs.slug }}"
           git checkout -b "$BRANCH"
-          git add src/content/geo/ src/content/geo-queue.yaml
+          git add src/content/geo/ src/content/geo-queue.yaml src/data/maillage.ts
           git commit -m "feat(seo): draft ${{ steps.gen.outputs.slug }} (brand-check ${{ steps.gen.outputs.score }}/10)"
           git push origin "$BRANCH"
 
           SLUG="${{ steps.gen.outputs.slug }}"
           SCORE="${{ steps.gen.outputs.score }}"
           VERDICT="${{ steps.gen.outputs.verdict }}"
-          PR_BODY=$(printf 'Page GEO générée automatiquement. Garde-fou build + facts_check passé.\n\n**Slug** : %s\n**Note brand-check** : %s/10\n**Verdict brand-check** : %s\n\nRelire le draft dans `src/content/geo/%s.md` avant merge (le détail des points relevés est dans le log du job).\n\n---\n_Généré automatiquement par seo-cron._' "$SLUG" "$SCORE" "$VERDICT" "$SLUG")
-          # La note apparaît dans le titre : qualité visible d'un coup d'œil dans la liste des PR.
-          gh pr create \
-            --base main \
-            --head "$BRANCH" \
-            --title "[SEO auto] $SLUG — brand-check $SCORE/10" \
-            --body "$PR_BODY"
+          if [ "${{ steps.verif.outcome }}" = "failure" ]; then
+            # Vérification en échec : PR en brouillon, marquée BLOQUÉ, avec l'erreur.
+            LOG=$(tail -n 40 /tmp/verif.log 2>/dev/null || echo "(/tmp/verif.log introuvable)")
+            PR_BODY=$(printf '⚠️ **BLOQUÉ** : la vérification (build + facts_check) a échoué. Ne pas merger cette page tant que l'"'"'erreur ci-dessous n'"'"'est pas corrigée.\n\n````text\n%s\n````\n\n**Slug** : %s\n**Note brand-check** : %s/10\n**Verdict brand-check** : %s\n\nLe draft est dans `src/content/geo/%s.md`, son maillage dans `src/data/maillage.ts`. Le log complet est dans l'"'"'artefact seo-gen-log du job.\n\n---\n_Généré automatiquement par seo-cron._' "$LOG" "$SLUG" "$SCORE" "$VERDICT" "$SLUG")
+            gh pr create \
+              --draft \
+              --base main \
+              --head "$BRANCH" \
+              --title "[SEO auto][BLOQUÉ] $SLUG — brand-check $SCORE/10" \
+              --body "$PR_BODY"
+          else
+            PR_BODY=$(printf 'Page GEO générée automatiquement. Garde-fou build + facts_check passé.\n\n**Slug** : %s\n**Note brand-check** : %s/10\n**Verdict brand-check** : %s\n\nRelire le draft dans `src/content/geo/%s.md` avant merge (le détail des points relevés est dans le log du job).\n\n---\n_Généré automatiquement par seo-cron._' "$SLUG" "$SCORE" "$VERDICT" "$SLUG")
+            # La note apparaît dans le titre : qualité visible d'un coup d'œil dans la liste des PR.
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "[SEO auto] $SLUG — brand-check $SCORE/10" \
+              --body "$PR_BODY"
+          fi
 
       # ---------- Log en cas de queue vide ----------
       - name: Empty queue notice
@@ -132,5 +150,16 @@ jobs:
         uses: actions/upload-artifact@v5
         with:
           name: seo-gen-log
-          path: /tmp/gen.log
+          path: |
+            /tmp/gen.log
+            /tmp/verif.log
           retention-days: 14
+
+      # ---------- Passage rouge si la vérification a échoué ----------
+      # La PR [BLOQUÉ] est ouverte plus haut ; on garde le passage en échec dans
+      # Actions pour que le blocage se voie.
+      - name: Échec si la vérification a échoué
+        if: steps.verif.outcome == 'failure'
+        run: |
+          echo "::error::Vérification (build + facts_check) en échec : PR ouverte en brouillon [BLOQUÉ]."
+          exit 1

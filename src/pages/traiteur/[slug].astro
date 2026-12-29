@@ -5,8 +5,7 @@
 // ============================================================
 // Lit la Content Collection "geo" (src/content/geo/*.md).
 // Rend un layout cream identique au Journal, avec un Schema
-// LocalBusiness ou Service selon le champ `schemaType` du
-// frontmatter.
+// Service rattaché à l'organisation NOCTA (cf. layout.astro).
 // ============================================================
 
 import { getCollection } from 'astro:content';
@@ -149,47 +148,22 @@ const areaServedValue = d.areaServed?.length
   ? d.areaServed.map((name) => ({ '@type': 'Place', name }))
   : { '@type': 'Place', name: d.zone };
 
-const baseAddress = {
-  '@type': 'PostalAddress',
-  addressLocality: 'Courbevoie',
-  addressRegion: 'Île-de-France',
-  addressCountry: 'FR',
-  ...(d.streetAddress ? { streetAddress: d.streetAddress, postalCode: '92400' } : {}),
-};
+// Une seule entreprise sur tout le site : l'organisation NOCTA, déclarée par
+// le layout sous l'identifiant ORGANISATION_ID. Chaque page locale décrit un
+// Service rattaché à elle (provider), jamais une seconde entreprise « NOCTA
+// Catering — [zone] ». Les champs `schemaType` et `streetAddress` du
+// frontmatter ne changent donc plus le balisage.
+const ORGANISATION_ID = `${siteUrl}/#organisation`;
 
-const schema =
-  d.schemaType === 'LocalBusiness'
-    ? {
-        '@context': 'https://schema.org',
-        '@type': 'CateringService',
-        name: `NOCTA Catering — ${d.zone}`,
-        description: d.description,
-        url: pageUrl,
-        image: `${siteUrl}/images/og-image.jpeg`,
-        areaServed: areaServedValue,
-        address: baseAddress,
-        priceRange: '€€€',
-        serviceType: 'Traiteur événementiel parisien',
-        servesCuisine: 'Cuisine événementielle française',
-        potentialAction: {
-          '@type': 'ReserveAction',
-          target: `${siteUrl}/contact`,
-          name: 'Demander un devis',
-        },
-      }
-    : {
-        '@context': 'https://schema.org',
-        '@type': 'Service',
-        name: d.title,
-        description: d.description,
-        url: pageUrl,
-        provider: {
-          '@type': 'Organization',
-          name: 'NOCTA Catering',
-          url: siteUrl,
-        },
-        areaServed: areaServedValue,
-      };
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: d.title,
+  description: d.description,
+  url: pageUrl,
+  provider: { '@id': ORGANISATION_ID },
+  areaServed: areaServedValue,
+};
 
 // Sprint B — FAQPage si frontmatter `faq` présent (max chances de rich snippet)
 const faqSchema = d.faq?.length
@@ -245,7 +219,7 @@ const displayH1 = d.h1 ?? d.title;
     {entrySlug === 'traiteur-courbevoie-la-defense' && (
       <section class="geo-proof" aria-label="Ce qui nous rend crédibles">
         <ul class="geo-proof-stats">
-          <li><span class="geo-proof-key">50+</span> événements réalisés</li>
+          <li><span class="geo-proof-key">70+</span> événements réalisés</li>
           <li>
             <a href="https://g.page/r/CQOWoTg-G7diEBE/review" target="_blank" rel="noopener noreferrer">
               <span class="geo-proof-key">5/5</span> sur Google
@@ -256,12 +230,12 @@ const displayH1 = d.h1 ?? d.title;
 
         <div class="geo-proof-clients">
           <p class="geo-proof-eyebrow">Ils nous font confiance</p>
-          <p class="geo-proof-names">Levi’s · The Galion Project · Colombus Consulting · Jus Mundi · AA Conseil · Messika · Originator</p>
+          <p class="geo-proof-names">Levi’s · The Galion Project · Columbus Consulting · Jus Mundi · AA Conseil · Messika · Originator</p>
         </div>
 
         <blockquote class="geo-proof-quote">
           <p>« L'apéritif, le dîner, le service étaient non seulement parfaits mais aussi très professionnels tout en étant chaleureux. »</p>
-          <cite>Valérie Ader — Colombus Consulting</cite>
+          <cite>Valérie Ader — Columbus Consulting</cite>
         </blockquote>
       </section>
     )}
@@ -285,8 +259,10 @@ const displayH1 = d.h1 ?? d.title;
     <!-- CTA réassurance / conversion -->
     <section class="geo-cta">
       <h2>Parlons de votre projet</h2>
-      <p>Un devis personnalisé sous 24 heures ouvrées.</p>
-      <a href="/contact" class="geo-cta-btn">Demander un devis</a>
+      <p>Un devis personnalisé sous 24 à 48 heures.</p>
+      {/* Le format de la page (ctaType : private | corporate) est transmis à
+          la fiche de réception, qui arrive présélectionnée. */}
+      <a href={`/contact?projet=${ctaType}`} class="geo-cta-btn">Demander un devis</a>
     </section>
 
     <!-- Maillage interne : 4 pages prestations -->

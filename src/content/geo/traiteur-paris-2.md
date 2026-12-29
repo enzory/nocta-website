@@ -21,7 +21,7 @@ Le profil type de nos clients dans le 2e : directeurs généraux qui reçoivent 
 
 **NOCTA Corporate** est le format le plus sollicité dans cet arrondissement. Il couvre les cocktails debout (18 à 24 pièces par personne, service en 45 à 90 minutes) et les cocktails dînatoires avec stations chaudes. Le buffet livré démarre à 40 € HT par personne. Le cocktail dînatoire démarre à 54 € HT par personne. Ce cadre convient aussi bien à une salle de réunion de 20 personnes qu’à un plateau ouvert de 120 invités. Le service peut être assuré en gants blancs ou en tenue sobre selon le registre souhaité.
 
-**NOCTA Private** trouve également sa place dans le 2e, notamment pour les dîners intimistes organisés dans des appartements de direction ou des suites privatisées. Ce format propose un menu construit autour des produits de saison, dressé à l’envoi, avec une proposition de vins sélectionnés par Enzo Ryon en accord avec chaque plat. Comptez entre 70 et 250 € HT par personne, chef et service compris. À table, de quelques convives à une cinquantaine, selon le lieu et le mobilier disponible. Si besoin, la location de matériel est chiffrée dans le devis. Le service reste attentif, avec une cuisine servie dans les conditions d’un restaurant.
+**NOCTA Private** trouve également sa place dans le 2e, notamment pour les dîners intimistes organisés dans des appartements de direction ou des suites privatisées. Ce format propose un menu construit autour des produits de saison, dressé à l’envoi, avec une proposition de vins sélectionnés par Enzo Ryon en accord avec chaque plat. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous. À table, de quelques convives à une cinquantaine, selon le lieu et le mobilier disponible. Si besoin, la location de matériel est chiffrée dans le devis. Le service reste attentif, avec une cuisine servie dans les conditions d’un restaurant.
 
 **NOCTA Signature** s’adresse aux projets qui sortent des formats standards : dîner de gala dans un lieu patrimonial, soirée de lancement avec scénographie culinaire intégrée, événement construit autour d’un lieu ou d’une contrainte spécifique. Ce format est proposé sur devis, après un premier échange pour qualifier le projet. Il convient aux entreprises dont l’événement constitue un moment de représentation à part entière.
 
@@ -33,16 +33,16 @@ Les cuisines sur place sont souvent absentes ou réduites à un coin kitchenette
 
 Le stationnement d’un véhicule utilitaire le temps du montage et du service reste le point de friction le plus fréquent dans cet arrondissement. Nous gérons cette logistique en interne, mais une coordination avec le gestionnaire de l’immeuble ou le responsable événementiel côté client facilite significativement l’intervention.
 
-Réponse à toute demande de devis sous 24 heures ouvrées. Pour un événement dans les 48 heures, appelez-nous directement au 06 50 01 16 16. Pour les formats Signature, les dîners servis et les événements de plus de 50 personnes, nous conseillons de nous contacter une semaine avant.
+Réponse à toute demande de devis sous 24 à 48 heures. Pour un événement dans les 48 heures, appelez-nous directement au 06 50 01 16 16. Pour les formats Signature, les dîners servis et les événements de plus de 50 personnes, nous conseillons de nous contacter une semaine avant.
 
 ## Pourquoi NOCTA dans le 2e arrondissement
 
 NOCTA a été fondé en avril 2025 par deux associés dont les parcours sont complémentaires : une cuisine construite dans des brigades étoilées et une sommellerie orientée clientèle grands comptes. Ce positionnement correspond directement au profil des entreprises du 2e arrondissement, qui reçoivent des interlocuteurs habitués à un certain niveau de table et pour qui un repas générique constitue un signal négatif.
 
-Parmi nos clients de référence figurent Levi’s, Messika, The Galion Project, Colombus Consulting et Jus Mundi — des structures pour lesquelles la qualité de la table fait partie du message adressé à leurs invités. C’est le même registre d’exigence que nous appliquons à chaque intervention, quelle qu’en soit l’échelle.
+Parmi nos clients de référence figurent Levi’s, Messika, The Galion Project, Columbus Consulting et Jus Mundi — des structures pour lesquelles la qualité de la table fait partie du message adressé à leurs invités. C’est le même registre d’exigence que nous appliquons à chaque intervention, quelle qu’en soit l’échelle.
 
 Nous ne sous-traitons pas le service : l’équipe qui conçoit la prestation est celle qui l’exécute. Enzo Ryon est présent sur les événements nécessitant une sommellerie en salle ou une relation client directe. Hugo Vinatier supervise la production et le dressage à l’envoi.
 
 ## Demande de devis
 
-Pour un événement dans le 2e arrondissement, transmettez-nous via la page [contact](/contact) la date, le nombre de convives, le type de format souhaité et les contraintes du lieu. Nous revenons vers vous dans les 24 heures ouvrées avec une première proposition chiffrée.
+Pour un événement dans le 2e arrondissement, transmettez-nous via la page [contact](/contact) la date, le nombre de convives, le type de format souhaité et les contraintes du lieu. Nous revenons vers vous sous 24 à 48 heures avec une première proposition chiffrée.

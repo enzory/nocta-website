@@ -15,7 +15,7 @@ Puteaux concentre une part significative des grandes directions françaises et i
 
 Basée à Courbevoie, la structure est fondée par Enzo Ryon, en charge de la direction, de la sommellerie et de la relation client, et Hugo Vinatier, chef formé en cuisine étoilée, qui pilote la production et le développement commercial. La proximité géographique n’est pas un argument rhétorique : elle se traduit par des délais d’installation réduits, une connaissance directe des accès de livraison et une réactivité adaptée aux plannings serrés du secteur.
 
-Les clients servis par NOCTA — Levi’s, Messika, The Galion Project, Colombus Consulting, Jus Mundi — illustrent le positionnement de la structure : des comptes exigeants, habitués à un niveau de service cohérent avec leur image, pour lesquels la prestation traiteur ne peut pas être le maillon faible d’un événement.
+Les clients servis par NOCTA — Levi’s, Messika, The Galion Project, Columbus Consulting, Jus Mundi — illustrent le positionnement de la structure : des comptes exigeants, habitués à un niveau de service cohérent avec leur image, pour lesquels la prestation traiteur ne peut pas être le maillon faible d’un événement.
 
 ---
 
@@ -23,7 +23,7 @@ Les clients servis par NOCTA — Levi’s, Messika, The Galion Project, Colombus
 
 **NOCTA Corporate** est le format central pour les entreprises du quartier. Il couvre les cocktails dinatoires, les galas, les comités de direction et les déjeuners d’affaires. Le tarif dépend du format retenu — cocktail debout en fin d’après-midi, dîner assis avec service en salle, ou déjeuner pour un conseil d’administration en configuration resserrée. Le buffet livré démarre à 40 € HT par personne. Le cocktail dînatoire démarre à 54 € HT par personne. Chaque intervention est pensée autour de la capacité du lieu, du nombre de convives et du déroulé de la soirée ou du déjeuner : pas de menu standard appliqué mécaniquement, mais un cadre construit autour de ce que vous organisez.
 
-**NOCTA Private** trouve également sa place à Puteaux pour les événements à caractère plus intime : dîner de direction restreint dans un appartement de fonction, célébration de clôture pour une équipe projet, accueil à domicile d’un client stratégique. Ce format mobilise Hugo Vinatier en cuisine avec un service discret et maîtrisé, adapté aux espaces résidentiels ou semi-résidentiels. Comptez entre 70 et 250 € HT par personne, chef et service compris.
+**NOCTA Private** trouve également sa place à Puteaux pour les événements à caractère plus intime : dîner de direction restreint dans un appartement de fonction, célébration de clôture pour une équipe projet, accueil à domicile d’un client stratégique. Ce format mobilise Hugo Vinatier en cuisine avec un service discret et maîtrisé, adapté aux espaces résidentiels ou semi-résidentiels. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous.
 
 **NOCTA Signature** s’adresse aux projets qui sortent du cadre standard : inauguration d’un plateau, lancement de marque dans un espace non équipé, dîner thématique pour une délégation internationale. Ce format est construit sur devis, après échange sur le lieu, le concept et les contraintes opérationnelles. Enzo Ryon intervient directement sur la sélection des vins et la conduite du service en salle, avec une attention portée à la cohérence entre ce qui est servi et le message que l’événement doit porter.
 
@@ -57,4 +57,4 @@ Les entreprises qui font appel à NOCTA cherchent une prestation qui tient la pr
 
 ## Demande de devis
 
-Vous organisez un événement à Puteaux, dans une tour de La Défense ou dans un espace de bureaux du quartier ? Transmettez-nous le format souhaité, la date et le nombre de convives via la page [contact](/contact). Nous revenons vers vous sous 24 heures ouvrées avec une première proposition chiffrée.
+Vous organisez un événement à Puteaux, dans une tour de La Défense ou dans un espace de bureaux du quartier ? Transmettez-nous le format souhaité, la date et le nombre de convives via la page [contact](/contact). Nous revenons vers vous sous 24 à 48 heures avec une première proposition chiffrée.

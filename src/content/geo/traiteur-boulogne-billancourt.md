@@ -11,9 +11,9 @@ faq:
   - question: "Intervenez-vous à Boulogne-Billancourt pour des événements d’entreprise et des dîners privés ?"
     answer: "Oui. Depuis notre base de Courbevoie, nous intervenons à Boulogne-Billancourt pour les deux : cocktails et déjeuners en entreprise, dîners à domicile, réceptions familiales. Le trajet court nous permet une mise en place précise et des ajustements de dernière minute."
   - question: "Quel est le minimum pour faire appel à vous ?"
-    answer: "Nos prestations démarrent à partir de 500 € HT de commande. Un dîner intime avec chef et service en salle entre donc pleinement dans nos formats."
+    answer: "Nos prestations démarrent à partir de 500 € HT pour les entreprises, 550 € TTC pour les particuliers. Un dîner intime avec chef et service en salle entre donc pleinement dans nos formats."
   - question: "Sous quel délai recevons-nous un devis ?"
-    answer: "Sous 24 heures ouvrées après un premier échange. Le devis détaille le menu, le service et la logistique propres à votre lieu."
+    answer: "Sous 24 à 48 heures après un premier échange. Le devis détaille le menu, le service et la logistique propres à votre lieu."
   - question: "Proposez-vous un accord mets et vins ?"
     answer: "Oui. Enzo, sommelier formé en restaurant étoilé, compose la sélection de vins en fonction du menu et de vos invités. C’est une ligne directrice, pas une liste."
 ---
@@ -26,9 +26,9 @@ Notre base est à Courbevoie. Boulogne-Billancourt est l’une de nos zones d’
 
 ## Les formats NOCTA adaptés à Boulogne-Billancourt
 
-**NOCTA Corporate** est le format le plus sollicité sur cette zone. Il couvre les cocktails dînatoires, les galas d’entreprise et les comités de direction. Le buffet livré démarre à 40 € HT par personne. Le cocktail dînatoire démarre à 54 € HT par personne. Pour un lancement de produit dans un showroom de la rue du Parc-de-Clagny ou un board dinner dans une salle privatisée d’un immeuble de bureaux, l’équipe apporte le matériel nécessaire, gère le dressage à l’envoi et assure le service en salle. La sommellerie est assurée par Enzo Ryon, qui sélectionne les vins en fonction du menu et du budget défini en amont.
+**NOCTA Corporate** est le format le plus sollicité sur cette zone. Il couvre les cocktails dînatoires, les galas d’entreprise et les comités de direction. Le buffet livré démarre à 40 € HT par personne. Le cocktail dînatoire démarre à 54 € HT par personne. Pour un lancement de produit dans un showroom à Boulogne-Billancourt ou un board dinner dans une salle privatisée d’un immeuble de bureaux, l’équipe apporte le matériel nécessaire, gère le dressage à l’envoi et assure le service en salle. La sommellerie est assurée par Enzo Ryon, qui sélectionne les vins en fonction du menu et du budget défini en amont.
 
-**NOCTA Private** s’adresse aux résidents de Boulogne-Billancourt qui souhaitent tenir un dîner à domicile — anniversaire, réunion de famille restreinte, dîner entre associés — sans déléguer l’organisation à un prestataire généraliste. Hugo Vinatier, formé en cuisine étoilée, conçoit le menu autour de votre table, du nombre de convives et des contraintes de votre cuisine. Comptez entre 70 et 250 € HT par personne, chef et service compris. L’équipe arrive en amont, installe le poste de travail, dresse et assure le service complet, puis repart en laissant les lieux nets.
+**NOCTA Private** s’adresse aux résidents de Boulogne-Billancourt qui souhaitent tenir un dîner à domicile — anniversaire, réunion de famille restreinte, dîner entre associés — sans déléguer l’organisation à un prestataire généraliste. Hugo Vinatier, formé en cuisine étoilée, conçoit le menu autour de votre table, du nombre de convives et des contraintes de votre cuisine. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous. L’équipe arrive en amont, installe le poste de travail, dresse et assure le service complet, puis repart en laissant les lieux nets.
 
 **NOCTA Signature** est mobilisé pour les événements qui nécessitent une construction plus profonde : format de restauration intégré à un événement de communication, dîner de soirée de gala avec découpe en salle, prestation pour un studio cherchant à marquer la fin d’un tournage ou d’une saison. Ce format est établi sur devis, après un échange avec l’équipe pour cerner le cadre précis, les contraintes du lieu et les attendus.
 
@@ -46,10 +46,10 @@ Nous pouvons intervenir dès 24 heures à l’avance, selon disponibilité. Pour
 
 NOCTA Catering a été fondé en avril 2025 par deux associés dont les profils sont complémentaires sur les attentes du marché événementiel parisien et des Hauts-de-Seine. Hugo Vinatier apporte une formation en cuisine étoilée et un sens de la rigueur du dressage et de l’envoi qui se traduit directement dans la tenue du service, même pour des formats courts ou des couverts serrés. Enzo Ryon assure la relation client, la sélection des vins et la coordination éditoriale des propositions.
 
-Nos clients de référence incluent des structures comme Levi’s, Messika, The Galion Project, Colombus Consulting et Jus Mundi. Ce périmètre couvre aussi bien le secteur du luxe que la tech, le conseil et la communication — autant de typologies présentes à Boulogne-Billancourt. Nous ne citons pas d’événements spécifiques, mais ces collaborations témoignent d’une capacité à travailler avec des directions générales et des équipes communication qui ont des exigences claires sur la tenue du service et la qualité des produits servis.
+Nos clients de référence incluent des structures comme Levi’s, Messika, The Galion Project, Columbus Consulting et Jus Mundi. Ce périmètre couvre aussi bien le secteur du luxe que la tech, le conseil et la communication — autant de typologies présentes à Boulogne-Billancourt. Nous ne citons pas d’événements spécifiques, mais ces collaborations témoignent d’une capacité à travailler avec des directions générales et des équipes communication qui ont des exigences claires sur la tenue du service et la qualité des produits servis.
 
 Nous n’avons pas vocation à proposer de la décoration florale, du mobilier événementiel ou du pilotage global de votre événement. Notre périmètre est la restauration, de la conception du menu au service en salle, et nous le tenons rigoureusement.
 
 ## Demande de devis
 
-Pour un événement à Boulogne-Billancourt — qu’il s’agisse d’un cocktail d’entreprise, d’un dîner privé ou d’une prestation intégrée à un événement de communication — vous pouvez nous adresser votre demande depuis la page contact. Précisez le format, la date, le nombre de convives et les contraintes du lieu : nous revenons vers vous sous 24 heures ouvrées avec une proposition adaptée.
+Pour un événement à Boulogne-Billancourt — qu’il s’agisse d’un cocktail d’entreprise, d’un dîner privé ou d’une prestation intégrée à un événement de communication — vous pouvez nous adresser votre demande depuis la page contact. Précisez le format, la date, le nombre de convives et les contraintes du lieu : nous revenons vers vous sous 24 à 48 heures avec une proposition adaptée.

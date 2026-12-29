@@ -11,11 +11,11 @@ faq:
   - question: "Organisez-vous des dîners de direction et des événements clients dans le 8e ?"
     answer: "Oui, c’est un format que nous connaissons bien : dîners de comité de direction, repas de closing, événements clients en format restreint. Service à table assuré par un chef de salle, vins choisis par notre sommelier."
   - question: "Quel budget prévoir ?"
-    answer: "Nos prestations démarrent à partir de 500 € HT de commande. Au-delà, le tarif dépend du format et du niveau de prestation — chaque devis est construit après un échange sur votre contexte."
+    answer: "Nos prestations démarrent à partir de 500 € HT pour les entreprises, 550 € TTC pour les particuliers. Au-delà, le tarif dépend du format et du niveau de prestation — chaque devis est construit après un échange sur votre contexte."
   - question: "Pouvez-vous intervenir dans nos bureaux ou dans un lieu loué ?"
     answer: "Les deux. Nous nous adaptons au lieu : bureaux, salons privés, espaces événementiels. Le repérage en amont fait partie de la prestation."
   - question: "Quelle est votre expérience sur ce type d’événements ?"
-    answer: "Plus de 50 événements réalisés, une note de 5/5 sur Google, et des références comme Levi’s, Messika ou Colombus Consulting. Hugo et Enzo sont formés en cuisine et en service étoilés."
+    answer: "Plus de 70 événements réalisés, une note de 5/5 sur Google, et des références comme Levi’s, Messika ou Columbus Consulting. Hugo et Enzo sont formés en cuisine et en service étoilés."
 ---
 
 ## Traiteur événementiel dans le 8e arrondissement de Paris
@@ -30,7 +30,7 @@ La clientèle que nous servons dans cette zone est principalement constituée de
 
 **NOCTA Corporate** est le format le plus sollicité dans l’arrondissement. Il couvre les cocktails dinatoires, les galas d’entreprise et les comités de direction. Le buffet livré démarre à 40 € HT par personne. Le cocktail dînatoire démarre à 54 € HT par personne. Ce format est pensé pour s’intégrer dans des salles de réunion transformées en espace de réception, des rooftops d’immeubles de bureaux ou des halls d’accueil privatisés. L’équipe gère l’ensemble de la prestation culinaire : mise en place, service, débarrassage, sans que le client ait à coordonner plusieurs intervenants.
 
-**NOCTA Private** s’adresse aux événements plus intimistes organisés dans des appartements haussmanniens ou des duplex du 8e, pour des célébrations privées, des dîners d’anniversaire ou des soirées en petit comité. Ce format propose un service à table complet, avec une carte adaptée aux contraintes de chaque cuisine — superficie, équipement, accès des livraisons. Comptez entre 70 et 250 € HT par personne, chef et service compris. Enzo Ryon assure personnellement la sélection des vins et accords mets lorsque la prestation l’exige.
+**NOCTA Private** s’adresse aux événements plus intimistes organisés dans des appartements haussmanniens ou des duplex du 8e, pour des célébrations privées, des dîners d’anniversaire ou des soirées en petit comité. Ce format propose un service à table complet, avec une carte adaptée aux contraintes de chaque cuisine — superficie, équipement, accès des livraisons. Comptez au minimum 77 € TTC par personne, chef et service compris. C’est un prix plancher : le prix final dépend du menu défini avec vous. Enzo Ryon assure personnellement la sélection des vins et accords mets lorsque la prestation l’exige.
 
 **NOCTA Signature** est disponible sur devis pour les événements qui requièrent une construction entièrement personnalisée : menu dégustation en plusieurs services, mise en scène culinaire spécifique à un thème ou à une identité de marque, format hybride entre dîner assis et cocktail. Ce niveau de prestation convient aux galas de lancement, aux soirées clients à fort enjeu ou aux événements où la restauration est au cœur du dispositif plutôt qu’en accompagnement.
 
@@ -50,7 +50,7 @@ Intervenir dans le 8e arrondissement implique de gérer plusieurs paramètres lo
 
 L’arrondissement concentre des interlocuteurs habitués à un niveau d’exigence élevé et peu disposés à gérer les imprévus le soir d’un événement. Notre organisation repose sur une préparation technique rigoureuse et une équipe réduite mais spécialisée, ce qui permet de limiter les points de friction.
 
-Enzo Ryon et Hugo Vinatier s’impliquent directement dans la préparation de chaque prestation : construction du menu, sélection des vins, coordination logistique, relation avec le référent événementiel côté client. Nous travaillons déjà avec des organisations dont les événements nécessitent ce niveau de préparation — parmi nos clients figurent Levi’s, Messika, The Galion Project, Colombus Consulting et Jus Mundi. Ces références reflètent notre capacité à intervenir dans des contextes à enjeux, avec des interlocuteurs exigeants sur la forme comme sur le fond.
+Enzo Ryon et Hugo Vinatier s’impliquent directement dans la préparation de chaque prestation : construction du menu, sélection des vins, coordination logistique, relation avec le référent événementiel côté client. Nous travaillons déjà avec des organisations dont les événements nécessitent ce niveau de préparation — parmi nos clients figurent Levi’s, Messika, The Galion Project, Columbus Consulting et Jus Mundi. Ces références reflètent notre capacité à intervenir dans des contextes à enjeux, avec des interlocuteurs exigeants sur la forme comme sur le fond.
 
 Nous ne sous-traitons pas la direction artistique ou culinaire de nos prestations. Le chef présent le soir de l’événement est celui qui a conçu le menu. La personne qui a répondu au devis est celle que vous retrouvez sur place.
 

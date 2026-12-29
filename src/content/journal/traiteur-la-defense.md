@@ -1,6 +1,6 @@
 ---
 title: "Traiteur à La Défense : les attentes des entreprises"
-description: "Cocktails, dîners de direction et déjeuners d’affaires à La Défense : contraintes d’accès en tour, niveau de cuisine et de service. Devis sous 24 h ouvrées."
+description: "Cocktails, dîners de direction et déjeuners d’affaires à La Défense : contraintes d’accès en tour, niveau de cuisine et de service. Devis sous 24 à 48 h."
 date: 2026-03-07
 slug: "traiteur-la-defense"
 category: "Corporate"
@@ -14,7 +14,7 @@ Nous travaillons avec des entreprises implantées à La Défense et à Courbevoi
 
 ## La contrainte logistique avant tout
 
-La plupart des bureaux de La Défense sont dans des tours avec des accès de livraison contraints, des horaires de monte-charge stricts, des règles de sécurité propres à chaque immeuble. Un cocktail pour 80 personnes au 34e étage d’une tour Hermitage, ça ne s’improvise pas.
+La plupart des bureaux de La Défense sont dans des tours avec des accès de livraison contraints, des horaires de monte-charge stricts, des règles de sécurité propres à chaque immeuble. Un cocktail pour 80 personnes au 34e étage d’une tour de La Défense, ça ne s’improvise pas.
 
 Ce que les entreprises attendent d’un traiteur dans ce contexte, c’est d’abord de ne pas avoir à gérer ces détails. Anticiper les contraintes d’accès, coordonner avec les équipes de sécurité, adapter le matériel à ce qui peut monter dans l’ascenseur de service — c’est notre travail, pas le leur.
 

@@ -4,7 +4,7 @@ import '../styles/global.css';
 
 const {
   title = 'Traiteur & Chef privé à Paris | NOCTA',
-  description = "NOCTA, traiteur parisien pour entreprises et particuliers. Chef privé, dîners et événements corporate en Île-de-France. Devis sous 24 h ouvrées.",
+  description = "NOCTA, traiteur parisien pour entreprises et particuliers. Chef privé, dîners et événements corporate en Île-de-France. Devis sous 24 à 48 h.",
   preloadHero,
   // noindex : pages utilitaires sorties de l'index (mentions-legales, merci,
   // commande). `follow` conservé pour ne pas couper le maillage de liens.
@@ -27,6 +27,54 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : null
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    {/* Provenance de la visite : posée à la PREMIÈRE page de la session
+         seulement, puis lue par la fiche de devis (FicheReception.astro,
+         champ caché « provenance »). sessionStorage uniquement, effacé à la
+         fermeture de l'onglet. Aucune donnée personnelle. Sans stockage
+         disponible, rien n'est posé et la fiche envoie « Inconnue ». */}
+    <script is:inline>
+      (function () {
+        try {
+          var CLE = 'nocta-provenance';
+          if (sessionStorage.getItem(CLE)) return;
+
+          var nu = function (h) { return (h || '').toLowerCase().replace(/^www\./, ''); };
+          var hote = '';
+          try { if (document.referrer) hote = nu(new URL(document.referrer).hostname); } catch (e) {}
+          if (hote === nu(location.hostname)) hote = '';   // navigation interne : pas une arrivée
+
+          var utm = '';
+          try { utm = new URLSearchParams(location.search).get('utm_source') || ''; } catch (e) {}
+
+          var IA = {
+            'chatgpt.com': 'ChatGPT', 'chat.openai.com': 'ChatGPT',
+            'perplexity.ai': 'Perplexity', 'gemini.google.com': 'Gemini',
+            'claude.ai': 'Claude', 'copilot.microsoft.com': 'Copilot',
+            'chat.mistral.ai': 'Le Chat (Mistral)', 'you.com': 'You.com'
+          };
+          var ia = IA[nu(utm)] || IA[hote];
+
+          var categorie;
+          if (ia) categorie = 'IA : ' + ia;
+          else if (/(^|\.)google\./.test(hote)) categorie = 'Recherche Google';
+          else if (/(^|\.)bing\.com$/.test(hote)) categorie = 'Recherche Bing';
+          else if (/duckduckgo|ecosia|qwant|yahoo/.test(hote)) categorie = 'Autre moteur';
+          else if (/instagram|linkedin|lnkd|facebook/.test(hote)) categorie = 'Réseau social';
+          else if (utm) categorie = 'Campagne : ' + utm;
+          else if (hote) categorie = 'Site externe : ' + hote;
+          else categorie = 'Accès direct ou application';
+
+          sessionStorage.setItem(CLE, JSON.stringify({
+            categorie: categorie,
+            hote: hote,
+            utm: utm,
+            entree: location.pathname,
+            date: new Date().toISOString().slice(0, 10)
+          }));
+        } catch (e) {}
+      })();
+    </script>
 
     {/* Logo animé : décidé AVANT le premier affichage pour éviter
          tout flash. Joué à la première page de la session uniquement, jamais
@@ -90,8 +138,11 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : null
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "CateringService",
+      "@type": "LocalBusiness",
+      "@id": "https://www.noctaparis.fr/#organisation",
       "name": "NOCTA Catering",
+      "legalName": "SARL H+E Catering",
+      "iso6523Code": "0009:94336446300019",
       "alternateName": "NOCTA",
       "description": "Traiteur parisien pour entreprises et particuliers exigeants. Chef formé en cuisine étoilée, sommelier pour les accords mets-vins, service en salle pour dîners privés, événements corporate et réceptions en Île-de-France.",
       "url": "https://www.noctaparis.fr",
@@ -111,11 +162,10 @@ const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : null
         {"@type": "AdministrativeArea", "name": "La Défense"},
         {"@type": "Country", "name": "France"}
       ],
-      "serviceType": ["Traiteur événementiel", "Chef privé à domicile", "Catering corporate", "Sommellerie événementielle"],
       "priceRange": "€€€",
       "founder": [
-        {"@type": "Person", "name": "Hugo Vinatier", "jobTitle": "Chef — formé à L'Astrance, Akrame, aux côtés de Thierry Marx"},
-        {"@type": "Person", "name": "Enzo Ryon", "jobTitle": "Maître d'hôtel & Sommelier — 14 ans en haute gastronomie étoilée"}
+        {"@type": "Person", "name": "Hugo Vinatier", "jobTitle": "Chef"},
+        {"@type": "Person", "name": "Enzo Ryon", "jobTitle": "Maître d'hôtel et sommelier"}
       ],
       "knowsAbout": ["gastronomie française", "cuisine étoilée", "sommellerie", "service de luxe", "événementiel corporate"],
       "sameAs": [

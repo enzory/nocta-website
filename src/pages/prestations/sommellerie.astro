@@ -4,6 +4,7 @@ import Header from '../../components/header.astro';
 import Footer from '../../components/Footer.astro';
 import CallToAction from '../../components/CallToAction.astro';
 import LogoSlider from '../../components/LogoSlider.astro';
+import BoutonDevis from '../../components/BoutonDevis.astro';
 
 // Ce que comprend la prestation (rendu en liste numérotée, comme « Nos formats »).
 const inclus = [
@@ -22,7 +23,7 @@ const faq = [
   },
   {
     q: 'Comment le vin est-il facturé ?',
-    a: 'À la bouteille ouverte. Seules les bouteilles servies sont facturées ; le prix comprend la mise en condition et le service.',
+    a: 'Selon la sélection retenue : les vins figurent dans le devis. Le prix comprend la mise en condition et le service.',
   },
   {
     q: 'Quels vins proposez-vous ?',
@@ -54,7 +55,7 @@ const servicesConseil = [
     '@type': 'Service',
     name: 'Création de carte des vins — NOCTA',
     description: 'Création de carte des vins pour un restaurant, un bar ou un hôtel par Enzo Ryon, sommelier : sélection des vins en fonction de la cuisine et de la clientèle, et construction de la carte. Sur devis.',
-    provider: { '@type': 'Organization', name: 'NOCTA Catering', url: 'https://www.noctaparis.fr' },
+    provider: { '@id': 'https://www.noctaparis.fr/#organisation' },
     areaServed: zonesServies,
     serviceType: 'Création de carte des vins',
   },
@@ -63,7 +64,7 @@ const servicesConseil = [
     '@type': 'Service',
     name: 'Conception de cave — NOCTA',
     description: 'Conception de cave pour un particulier ou une entreprise par Enzo Ryon, sommelier : une cave pensée selon les goûts et le budget, des vins à boire rapidement comme des vins de garde. Sur devis.',
-    provider: { '@type': 'Organization', name: 'NOCTA Catering', url: 'https://www.noctaparis.fr' },
+    provider: { '@id': 'https://www.noctaparis.fr/#organisation' },
     areaServed: zonesServies,
     serviceType: 'Conception de cave',
   },
@@ -74,7 +75,7 @@ const lien = 'underline underline-offset-4 decoration-nocta-black/25 hover:decor
 
 <Layout
   title="Sommelier pour événement et accords mets-vins | NOCTA"
-  description="Accords mets-vins, carte des vins et conception de cave par Enzo Ryon, sommelier de NOCTA, à Paris et La Défense. Devis sous 24 h ouvrées."
+  description="Accords mets-vins, carte des vins et conception de cave par Enzo Ryon, sommelier de NOCTA, à Paris et La Défense. Devis sous 24 à 48 h."
 >
   <Header />
 
@@ -115,6 +116,9 @@ const lien = 'underline underline-offset-4 decoration-nocta-black/25 hover:decor
         <p class="font-sans text-base lg:text-lg font-normal text-nocta-cream/70 max-w-2xl animate-fade-up" style="animation-delay: 0.5s; opacity: 0;">
           Enzo Ryon, sommelier et cofondateur de NOCTA, compose l’accord mets-vins de chaque événement : à partir du menu retenu, ou de vos goûts si vous préférez partir du vin.
         </p>
+        <div class="mt-8 animate-fade-up" style="animation-delay: 0.65s; opacity: 0;">
+          <BoutonDevis href="/contact" />
+        </div>
       </div>
     </section>
 
@@ -176,8 +180,11 @@ const lien = 'underline underline-offset-4 decoration-nocta-black/25 hover:decor
         <div class="reveal">
           <h2 class="t-h2 text-nocta-black mb-8">Tarif</h2>
           <p class="font-sans text-sm font-normal text-nocta-grey leading-relaxed max-w-2xl">
-            Le vin est facturé à la bouteille ouverte : seules les bouteilles servies sont décomptées. Le prix comprend la sélection, la mise en condition et le service. Il dépend des vins retenus et figure dans votre devis, envoyé sous 24 heures ouvrées.
+            Le vin est facturé selon la sélection retenue. Le prix comprend la sélection, la mise en condition et le service. Il dépend des vins retenus et figure dans votre devis, envoyé sous 24 à 48 heures.
           </p>
+          <div class="mt-10">
+            <BoutonDevis variant="noir" href="/contact" />
+          </div>
         </div>
       </div>
     </section>
@@ -248,11 +255,11 @@ const lien = 'underline underline-offset-4 decoration-nocta-black/25 hover:decor
     <section class="bg-nocta-black py-24 lg:py-32">
       <div class="max-w-7xl mx-auto px-6 lg:px-12">
         <div class="mb-12 reveal">
-          <p class="t-eyebrow text-nocta-cream/40 mb-4">À lire</p>
+          <p class="t-eyebrow text-nocta-cream/60 mb-4">À lire</p>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <a href="/journal/sommelier-evenement" class="group block border border-nocta-cream/10 p-8 hover:border-nocta-cream/30 transition-all duration-300 reveal" style="transition-delay: 0.1s">
-            <p class="t-eyebrow text-nocta-cream/40 mb-3">Expertise</p>
+            <p class="t-eyebrow text-nocta-cream/60 mb-3">Expertise</p>
             <p class="font-serif text-xl lg:text-2xl font-light text-nocta-cream group-hover:text-white transition-colors">Sommelier pour un événement : pourquoi ça change tout</p>
           </a>
         </div>
@@ -269,8 +276,8 @@ const lien = 'underline underline-offset-4 decoration-nocta-black/25 hover:decor
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "Sommellerie et accords mets-vins — NOCTA",
-    "description": "Accords mets-vins sur mesure par Enzo Ryon, sommelier : dîners, galas et cocktails à Paris et La Défense. Service compris, facturé à la bouteille ouverte.",
-    "provider": {"@type": "Organization", "name": "NOCTA Catering", "url": "https://www.noctaparis.fr"},
+    "description": "Accords mets-vins sur mesure par Enzo Ryon, sommelier : dîners, galas et cocktails à Paris et La Défense. Sélection, mise en condition et service compris.",
+    "provider": {"@id": "https://www.noctaparis.fr/#organisation"},
     "areaServed": [{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "La Défense"}, {"@type": "AdministrativeArea", "name": "Hauts-de-Seine"}],
     "serviceType": "Sommellerie événementielle"
   })} />
