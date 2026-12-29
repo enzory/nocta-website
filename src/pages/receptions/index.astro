@@ -1,0 +1,104 @@
+---
+import Layout from '../../layouts/layout.astro';
+import Header from '../../components/header.astro';
+import Footer from '../../components/Footer.astro';
+import CallToAction from '../../components/CallToAction.astro';
+import ArrowRight from '../../components/ArrowRight.astro';
+
+// Réceptions de 2026, de la plus récente à la plus ancienne.
+// `href` : seulement si la réception a sa page de détail.
+const receptions: { date: string; convives: number; titre: string; texte: string; href?: string }[] = [
+  {
+    date: 'Jeudi 17 décembre 2026',
+    convives: 80,
+    titre: 'Cocktail à la Salle Gaveau',
+    texte: 'Six bouchées par personne, servies au plateau avant le concert, puis le champagne à l’entracte.',
+  },
+  {
+    date: 'Vendredi 27 novembre 2026',
+    convives: 16,
+    titre: 'Dîner d’anniversaire dans un appartement',
+    texte: 'Six amuse-bouches à l’apéritif, un carpaccio de bar, une pintade fermière d’Auvergne avec tombée d’épinards et carottes glacées, puis un chariot de quatre desserts.',
+  },
+  {
+    date: 'Jeudi 19 novembre 2026',
+    convives: 14,
+    titre: 'Dîner privé au 216 Faubourg',
+    texte: 'Deux bouchées à l’arrivée, puis un œuf parfait aux girolles, un magret de canard et une pavlova saveur Tatin.',
+    href: '/receptions/diner-216-faubourg-19-novembre',
+  },
+];
+---
+
+<Layout
+  title="Réceptions 2026 : dîners et cocktails à Paris | NOCTA"
+  description="Un cocktail à la Salle Gaveau, un dîner d’anniversaire en appartement, un dîner privé au 216 Faubourg : des réceptions servies par NOCTA à Paris en 2026."
+>
+  <Header light />
+
+  <main id="contenu">
+
+    <!-- En-tête : même dessin que /journal -->
+    <section class="bg-nocta-cream pt-40 pb-16 lg:pt-52 lg:pb-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <p class="t-eyebrow text-nocta-grey mb-6 animate-fade-up" style="animation-delay: 0.2s; opacity: 0;">
+          Réceptions
+        </p>
+        <h1 class="t-h1 xl:text-7xl text-nocta-black max-w-3xl animate-fade-up" style="animation-delay: 0.4s; opacity: 0;">
+          Nos réceptions de&nbsp;2026.
+        </h1>
+        <p class="t-body text-nocta-black/70 mt-8 animate-fade-up" style="animation-delay: 0.6s; opacity: 0;">
+          Un cocktail avant un concert, un anniversaire en appartement et un dîner privé, servis à Paris en novembre et en décembre.
+        </p>
+      </div>
+    </section>
+
+    <!-- Liste : mêmes lignes que la liste des articles du Journal -->
+    <section class="bg-nocta-cream pb-28 lg:pb-40">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+        {receptions.map((r) => {
+          const Ligne = r.href ? 'a' : 'div';
+          return (
+            <Ligne
+              href={r.href}
+              class:list={[
+                'flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 border-t border-nocta-black/10 py-10 reveal',
+                r.href && 'group',
+              ]}
+            >
+              <div>
+                <p class="t-eyebrow text-nocta-grey mb-3">{r.date} · {r.convives} convives</p>
+                <h2 class="t-h3-lg text-nocta-black leading-tight mb-3">{r.titre}</h2>
+                <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-xl">{r.texte}</p>
+              </div>
+              {r.href && (
+                <span class="t-label inline-flex items-center gap-2 shrink-0 lg:pt-1 text-nocta-black/60 group-hover:text-nocta-black transition-colors duration-200">
+                  Voir le menu <ArrowRight />
+                </span>
+              )}
+            </Ligne>
+          );
+        })}
+
+        <div class="border-t border-nocta-black/10"></div>
+
+      </div>
+    </section>
+
+    <CallToAction />
+
+  </main>
+
+  <Footer />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.noctaparis.fr/"},
+      {"@type": "ListItem", "position": 2, "name": "Réceptions", "item": "https://www.noctaparis.fr/receptions"}
+    ]
+  })} />
+
+</Layout>

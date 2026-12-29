@@ -1,0 +1,26 @@
+---
+/*
+  Annotation manuscrite discrète, à côté d'un plat (pages /receptions).
+  Même écriture et même encre que la fiche de réception (FicheReception.astro) :
+  La Belle Aurore, bleu-noir #1B2438, lisible sur le fond cream.
+*/
+---
+
+<span class="annotation"><slot /></span>
+
+<style>
+  @font-face {
+    font-family: "La Belle Aurore";
+    src: url("/fonts/la-belle-aurore-latin.woff2") format("woff2");
+    font-weight: 400; font-style: normal; font-display: swap;
+  }
+  .annotation {
+    display: inline-block;
+    font-family: "La Belle Aurore", var(--font-serif);
+    font-size: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    color: #1B2438;
+    transform: rotate(-2deg);
+  }
+</style>
