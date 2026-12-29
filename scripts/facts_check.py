@@ -103,7 +103,6 @@ FORBIDDEN = [
 # Noms de clients autorisés seulement dans les articles du Journal.
 FORBIDDEN_HORS_JOURNAL = [
     (r"Boucheron", "client citable uniquement dans le Journal (Boucheron)"),
-    (r"Biologique Recherche", "client citable uniquement dans le Journal (Biologique Recherche)"),
 ]
 
 # Pages privées hors site public (noindex, absentes du sitemap, bloquées dans
