@@ -52,6 +52,7 @@ const { reception: r } = Astro.props as { reception: Reception };
                   {p.temps && <p class="t-eyebrow text-nocta-grey mb-3">{p.temps}</p>}
                   <h3 class="font-serif text-xl lg:text-2xl font-normal text-nocta-black leading-snug">{p.plat}</h3>
                   {p.detail && <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-md mx-auto mt-2">{p.detail}</p>}
+                  {p.variante && <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-md mx-auto mt-2">{p.variante}</p>}
                   {p.note && <p class="mt-2"><Annotation>{p.note}</Annotation></p>}
                 </div>
               ))}

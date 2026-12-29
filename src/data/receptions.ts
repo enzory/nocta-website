@@ -9,6 +9,7 @@ export interface Plat {
   temps?: string;   // « Entrée », « Plat »… au-dessus du plat
   plat: string;
   detail?: string;
+  variante?: string; // version servie à un régime particulier
   note?: string;    // annotation manuscrite
 }
 
@@ -128,7 +129,7 @@ export const receptions: Reception[] = [
         intro: 'Deux par personne, à l’arrivée.',
         plats: [
           { plat: 'Gougère au comté' },
-          { plat: 'Endive, houmous, noix', detail: 'Pour le convive végétarien : betterave, crème de betterave au sésame' },
+          { plat: 'Endive, houmous, noix', variante: 'Pour le convive végétarien : betterave, crème de betterave au sésame' },
         ],
       },
       {
@@ -137,7 +138,7 @@ export const receptions: Reception[] = [
         titre: 'Le menu',
         plats: [
           { temps: 'Entrée', plat: 'Œuf parfait', detail: 'Girolles, sabayon balsamique', note: 'une assiette adaptée' },
-          { temps: 'Plat', plat: 'Magret de canard', detail: 'Sauce cassis, légumes d’automne' },
+          { temps: 'Plat', plat: 'Magret de canard', detail: 'Sauce cassis, légumes d’automne', variante: 'Pour le convive végétarien : betterave rôtie, sauce cassis, légumes d’automne' },
           { temps: 'Dessert', plat: 'Pavlova saveur Tatin', note: 'une assiette adaptée' },
         ],
         texte: 'Le menu a été arrêté trois jours avant le dîner, puis l’entrée et le dessert ont été repris pour l’allergie au lait d’un convive.',
