@@ -15,7 +15,7 @@ faq:
   - question: "Pouvez-vous intervenir dans nos bureaux ou dans un lieu loué ?"
     answer: "Les deux. Nous nous adaptons au lieu : bureaux, salons privés, espaces événementiels. Le repérage en amont fait partie de la prestation."
   - question: "Quelle est votre expérience sur ce type d’événements ?"
-    answer: "Plus de 50 événements réalisés, une note de 5/5 sur Google, et des références comme Levi’s, Messika ou Columbus Consulting. Hugo et Enzo sont formés en cuisine et en service étoilés."
+    answer: "Plus de 70 événements réalisés, une note de 5/5 sur Google, et des références comme Levi’s, Messika ou Columbus Consulting. Hugo et Enzo sont formés en cuisine et en service étoilés."
 ---
 
 ## Traiteur événementiel dans le 8e arrondissement de Paris
