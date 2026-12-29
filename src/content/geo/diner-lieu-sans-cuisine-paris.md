@@ -49,7 +49,7 @@ Les régimes alimentaires et les allergies sont pris en compte dès le devis : c
 
 Transformer un showroom ou des bureaux en salle à manger fonctionnelle suppose une coordination entre la cuisine, le service et la logistique du lieu. Hugo Vinatier adapte le menu à ce que le lieu permet de faire : cuisson partielle sur induction, dressage à l'envoi, nombre de services ajusté à la durée de la soirée. Enzo Ryon assure la sommellerie et la coordination du service en salle.
 
-NOCTA a notamment travaillé pour Levi's, Messika, The Galion Project, Jus Mundi et Columbus Consulting.
+NOCTA a notamment travaillé pour Levi's, Messika, The Galion Project, Jus Mundi et Colombus Consulting.
 
 Le devis répond à toute demande sous 24 à 48 heures. Pour un événement prévu dans les 48 heures, il est préférable d'appeler directement au 06 50 01 16 16.
 
