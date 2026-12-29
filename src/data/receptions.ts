@@ -72,7 +72,7 @@ export const receptions: Reception[] = [
     date: 'Vendredi 27 novembre 2026',
     convives: 16,
     titre: 'Dîner d’anniversaire dans un appartement',
-    resume: 'Six amuse-bouches à l’apéritif, un carpaccio de bar, une pintade fermière d’Auvergne avec tombée d’épinards et carottes glacées, puis un chariot de quatre desserts.',
+    resume: 'Six amuse-bouches à l’apéritif, un carpaccio de bar, une pintade fermière d’Auvergne avec tombée d’épinards et carottes glacées, puis un chariot de quatre desserts choisis par les hôtes.',
     titreSeo: 'Dîner d’anniversaire en appartement, Paris 2026 | NOCTA',
     description: 'Le menu d’un dîner d’anniversaire de 16 convives servi par NOCTA dans un appartement parisien, le vendredi 27 novembre 2026.',
     lienDevis: '/contact?projet=private',
