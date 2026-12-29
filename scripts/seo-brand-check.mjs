@@ -142,12 +142,13 @@ const AUTHORIZED_CLIENTS = [
   "The Galion Project",
   "Galion Project",
   "Galion",
-  "Columbus Consulting",
+  "Colombus Consulting",
   "Colombus",
   "Jus Mundi",
   "AA Conseil",
   "Messika",
   "Originator",
+  "Biologique Recherche",
 ];
 
 // Clients citables UNIQUEMENT dans les articles du Journal (/journal/*),
@@ -155,7 +156,6 @@ const AUTHORIZED_CLIENTS = [
 // Le générateur ne produit que des pages par ville : toute mention est éliminatoire.
 const REFUSED_CLIENTS_HORS_JOURNAL = [
   { pattern: /\bBoucheron\b/gi, flag: "CLIENT_JOURNAL_ONLY_BOUCHERON" },
-  { pattern: /\bBiologique\s+Recherche\b/gi, flag: "CLIENT_JOURNAL_ONLY_BIOLOGIQUE_RECHERCHE" },
 ];
 
 // Refuse les clients réservés au Journal, sauf si le contenu est un article du Journal.
@@ -260,7 +260,7 @@ function checkDuplication(markdown, excludeId) {
 
 const SCORING_PROMPT = `Tu es l'éditeur en chef de NOCTA Catering. Ton job : valider ou rejeter un contenu SEO avant publication.
 
-NOCTA est un traiteur HAUT DE GAMME parisien. Clients citables : Levi's, The Galion Project, Columbus Consulting, Jus Mundi, AA Conseil, Messika, Originator. Aucun autre client ne peut être cité dans ce contenu.
+NOCTA est un traiteur HAUT DE GAMME parisien. Clients citables : Levi's, The Galion Project, Colombus Consulting, Jus Mundi, AA Conseil, Messika, Originator, Biologique Recherche. Aucun autre client ne peut être cité dans ce contenu.
 
 Règles éditoriales NOCTA :
 - Jamais "chef étoilé" → "formé en cuisine étoilée"

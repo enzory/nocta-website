@@ -41,7 +41,7 @@ Le rangement et le nettoyage sont faits dans la foulée. La cuisine est rendue p
 
 Pour un chef privé à domicile chez NOCTA, comptez au minimum 77 € TTC par personne, sans plafond. C’est un prix plancher : le prix final dépend du menu défini avec vous. Ce tarif inclut tout : la conception du menu, les courses et produits, la préparation sur place, le service à table avec sommelier, et le nettoyage complet.
 
-Un dîner en 3 temps avec des produits de saison se situe autour de 77 à 88 € TTC par personne. Un menu en 5 temps avec des produits d’exception — Saint-Jacques, ris de veau, truffe selon la saison — dépasse 150 € par personne.
+Un dîner en 3 temps avec des produits de saison se situe autour de 77 à 88 € TTC par personne. Un menu en 5 temps avec des produits d’exception — Saint-Jacques, ris de veau, truffe selon la saison — dépasse 165 € TTC par personne.
 
 Le minimum de commande est de 550 € TTC, sans minimum de convives. Un dîner pour 6 personnes à 95 € TTC par personne est tout à fait réalisable.
 
@@ -63,4 +63,4 @@ Nous intervenons aussi pour des séjours en villa — Saint-Tropez, Côte d’Az
 
 Contactez-nous directement par email à contact@noctaparis.fr, par téléphone au 06 50 01 16 16, ou via le formulaire de contact sur notre site. Décrivez votre projet — date, nombre de convives, envies — et vous recevrez une proposition détaillée sous 24 à 48 heures.
 
-NOCTA Catering est un service de traiteur et chef privé haut de gamme basé à Paris, fondé par Hugo Vinatier (chef formé à L’Astrance 3 étoiles, Akrame, aux côtés de Thierry Marx) et Enzo Ryon (maître d’hôtel et sommelier, 14 ans en haute gastronomie étoilée). Plus de 70 événements réalisés à Paris et en Île-de-France pour des particuliers et des entreprises comme Levi’s, The Galion Project, Jus Mundi et Columbus Consulting.
+NOCTA Catering est un service de traiteur et chef privé haut de gamme basé à Paris, fondé par Hugo Vinatier (chef formé à L’Astrance 3 étoiles, Akrame, aux côtés de Thierry Marx) et Enzo Ryon (maître d’hôtel et sommelier, 14 ans en haute gastronomie étoilée). Plus de 70 événements réalisés à Paris et en Île-de-France pour des particuliers et des entreprises comme Levi’s, The Galion Project, Jus Mundi et Colombus Consulting.

@@ -52,7 +52,7 @@ const FAITS_REFERENCE = readFileSync(path.join(ROOT, "scripts/faits-reference.md
 // on retire leur ligne des faits envoyés au générateur.
 const FAITS_GEO = FAITS_REFERENCE
   .split("\n")
-  .filter((ligne) => !/Boucheron|Biologique Recherche/i.test(ligne))
+  .filter((ligne) => !/Boucheron/i.test(ligne))
   .join("\n");
 
 // ============================================================
@@ -480,7 +480,7 @@ async function main() {
     console.error(`   Flags : ${check.flags.join(" | ")}`);
   }
 
-  // 3bis. Client réservé au Journal (Boucheron, Biologique Recherche) cité
+  // 3bis. Client réservé au Journal (Boucheron) cité
   //       malgré les consignes : une seule nouvelle génération, même sujet.
   //       Les flags sont des chaînes (« CLIENT_JOURNAL_ONLY_BOUCHERON… ») ;
   //       un objet { code } est aussi accepté.
