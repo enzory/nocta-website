@@ -4,30 +4,7 @@ import Header from '../../components/header.astro';
 import Footer from '../../components/Footer.astro';
 import CallToAction from '../../components/CallToAction.astro';
 import ArrowRight from '../../components/ArrowRight.astro';
-
-// Réceptions de 2026, de la plus récente à la plus ancienne.
-// `href` : seulement si la réception a sa page de détail.
-const receptions: { date: string; convives: number; titre: string; texte: string; href?: string }[] = [
-  {
-    date: 'Jeudi 17 décembre 2026',
-    convives: 80,
-    titre: 'Cocktail à la Salle Gaveau',
-    texte: 'Six bouchées par personne, servies au plateau avant le concert, puis le champagne à l’entracte.',
-  },
-  {
-    date: 'Vendredi 27 novembre 2026',
-    convives: 16,
-    titre: 'Dîner d’anniversaire dans un appartement',
-    texte: 'Six amuse-bouches à l’apéritif, un carpaccio de bar, une pintade fermière d’Auvergne avec tombée d’épinards et carottes glacées, puis un chariot de quatre desserts.',
-  },
-  {
-    date: 'Jeudi 19 novembre 2026',
-    convives: 14,
-    titre: 'Dîner privé au 216 Faubourg',
-    texte: 'Deux bouchées à l’arrivée, puis un œuf parfait aux girolles, un magret de canard et une pavlova saveur Tatin.',
-    href: '/receptions/diner-216-faubourg-19-novembre',
-  },
-];
+import { receptions } from '../../data/receptions';
 ---
 
 <Layout
@@ -57,29 +34,21 @@ const receptions: { date: string; convives: number; titre: string; texte: string
     <section class="bg-nocta-cream pb-28 lg:pb-40">
       <div class="max-w-7xl mx-auto px-6 lg:px-12">
 
-        {receptions.map((r) => {
-          const Ligne = r.href ? 'a' : 'div';
-          return (
-            <Ligne
-              href={r.href}
-              class:list={[
-                'flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 border-t border-nocta-black/10 py-10 reveal',
-                r.href && 'group',
-              ]}
-            >
-              <div>
-                <p class="t-eyebrow text-nocta-grey mb-3">{r.date} · {r.convives} convives</p>
-                <h2 class="t-h3-lg text-nocta-black leading-tight mb-3">{r.titre}</h2>
-                <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-xl">{r.texte}</p>
-              </div>
-              {r.href && (
-                <span class="t-label inline-flex items-center gap-2 shrink-0 lg:pt-1 text-nocta-black/60 group-hover:text-nocta-black transition-colors duration-200">
-                  Voir le menu <ArrowRight />
-                </span>
-              )}
-            </Ligne>
-          );
-        })}
+        {receptions.map((r) => (
+          <a
+            href={`/receptions/${r.slug}`}
+            class="group flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 border-t border-nocta-black/10 py-10 hover:opacity-70 transition-opacity duration-200 reveal"
+          >
+            <div>
+              <p class="t-eyebrow text-nocta-grey mb-3">{r.date} · {r.convives} convives</p>
+              <h2 class="t-h3-lg text-nocta-black leading-tight mb-3">{r.titre}</h2>
+              <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-xl">{r.resume}</p>
+            </div>
+            <span class="t-label inline-flex items-center gap-2 shrink-0 lg:pt-1 text-nocta-black/60 group-hover:text-nocta-black transition-colors duration-200">
+              Voir le menu <ArrowRight />
+            </span>
+          </a>
+        ))}
 
         <div class="border-t border-nocta-black/10"></div>
 
