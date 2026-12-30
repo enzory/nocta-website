@@ -112,6 +112,12 @@ export const receptions: Reception[] = [
           { plat: 'Fromage de Laurent Dubois' },
         ],
       },
+      {
+        // Phrase validée par Enzo : ne pas reformuler.
+        titre: 'Les vins',
+        intro: 'Champagne et rouges de la cave des hôtes, Châteauneuf-du-Pape blanc 2023 du Clos du Mont-Olivet apporté par NOCTA.',
+        plats: [],
+      },
     ],
   },
   {
