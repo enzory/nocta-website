@@ -46,7 +46,7 @@ Tout texte publié sur le site doit respecter ces faits. En cas de doute, ne pas
 - Réceptions sans alcool : NOCTA a déjà réalisé des réceptions entièrement sans alcool, sur plusieurs services.
 
 ## Clients citables
-- Levi's, The Galion Project, Colombus Consulting, Jus Mundi, AA Conseil, Messika, Originator, Biologique Recherche.
-- Biologique Recherche : citable sur tout le site, bandeau de logos compris (Enzo, 29/12/2026).
-- Boucheron : citable uniquement dans les articles du Journal, jamais en logo ni sur les autres pages.
-- Ne citer aucun autre client que ceux de cette liste.
+- Règle générale : tous les clients de NOCTA sont citables, sur tout le site et en logo (Enzo, 02/01/2027).
+- Clients connus : Levi's, The Galion Project, Colombus Consulting, Jus Mundi, AA Conseil, Messika, Originator, Biologique Recherche, Fever, McKinsey & Company, Cavissima, Inherent Cyber, APM, Fondation Anne et Frédéric Potter.
+- Seule exception, Boucheron : citable uniquement dans les articles du Journal, jamais en logo ni sur les autres pages.
+- Ne jamais inventer un client. Un client réel absent de cette liste s'ajoute d'abord ici et dans scripts/seo-brand-check.mjs, puis se cite.
