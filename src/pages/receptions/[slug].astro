@@ -1,0 +1,92 @@
+---
+import Layout from '../../layouts/layout.astro';
+import Header from '../../components/header.astro';
+import Footer from '../../components/Footer.astro';
+import CallToAction from '../../components/CallToAction.astro';
+import Annotation from '../../components/Annotation.astro';
+import { receptions, type Reception } from '../../data/receptions';
+
+// Une page par réception. Contenu : src/data/receptions.ts.
+export function getStaticPaths() {
+  return receptions.map((reception) => ({ params: { slug: reception.slug }, props: { reception } }));
+}
+
+const { reception: r } = Astro.props as { reception: Reception };
+---
+
+<Layout title={r.titreSeo} description={r.description}>
+  <Header light />
+
+  <main id="contenu">
+
+    <!-- En-tête : même dessin que /journal et /receptions -->
+    <section class="bg-nocta-cream pt-40 pb-16 lg:pt-52 lg:pb-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <p class="t-eyebrow text-nocta-grey mb-6 animate-fade-up" style="animation-delay: 0.2s; opacity: 0;">
+          {r.date} · {r.convives} convives
+        </p>
+        <h1 class="t-h1 xl:text-7xl text-nocta-black max-w-4xl animate-fade-up" style="animation-delay: 0.4s; opacity: 0;">
+          {r.titre.replace('216 ', '216\u00a0')}.
+        </h1>
+      </div>
+    </section>
+
+    <!-- Menu : même composition que les exemples de menus de NOCTA Private -->
+    <section class="bg-nocta-cream pb-24 lg:pb-36">
+      <div class="max-w-3xl mx-auto px-6 lg:px-12 text-center">
+
+        <div class="border-t border-nocta-black/10 mb-16 lg:mb-20"></div>
+
+        {r.parties.map((partie, i) => (
+          <Fragment>
+            {i > 0 && <div class="w-12 h-px bg-nocta-black/20 mx-auto my-16"></div>}
+
+            <div class="reveal">
+              <h2 class="t-h2 text-nocta-black">{partie.titre}</h2>
+              {partie.intro && <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-xl mx-auto mt-4">{partie.intro}</p>}
+            </div>
+
+            <div class="mt-4">
+              {partie.plats.map((p) => (
+                <div class:list={['reveal', p.temps ? 'pt-10' : 'pt-7']}>
+                  {p.temps && <p class="t-eyebrow text-nocta-grey mb-3">{p.temps}</p>}
+                  <h3 class="font-serif text-xl lg:text-2xl font-normal text-nocta-black leading-snug">{p.plat}</h3>
+                  {p.detail && <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-md mx-auto mt-2">{p.detail}</p>}
+                  {p.variante && <p class="font-sans text-base font-normal leading-relaxed text-nocta-grey max-w-md mx-auto mt-2">{p.variante}</p>}
+                  {p.note && <p class="mt-2"><Annotation>{p.note}</Annotation></p>}
+                </div>
+              ))}
+            </div>
+
+            {partie.texte && <p class="t-body text-nocta-black/80 mx-auto mt-14 reveal">{partie.texte}</p>}
+          </Fragment>
+        ))}
+
+        <!-- Retour : même lien que « Retour au Journal » -->
+        <div class="mt-20 pt-10 border-t border-nocta-black/10 text-left">
+          <a href="/receptions" class="t-label inline-flex items-center gap-3 min-h-11 text-nocta-black/60 hover:text-nocta-black transition-colors duration-200">
+            <span class="w-6 h-px bg-current inline-block"></span>
+            Toutes les réceptions
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <CallToAction ctaHref={r.lienDevis} />
+
+  </main>
+
+  <Footer />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.noctaparis.fr/"},
+      {"@type": "ListItem", "position": 2, "name": "Réceptions", "item": "https://www.noctaparis.fr/receptions"},
+      {"@type": "ListItem", "position": 3, "name": r.titre, "item": `https://www.noctaparis.fr/receptions/${r.slug}`}
+    ]
+  })} />
+
+</Layout>
