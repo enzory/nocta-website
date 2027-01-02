@@ -5,6 +5,8 @@ import tailwindcss from '@tailwindcss/vite';
 
 import react from '@astrojs/react';
 
+import { lastmod } from './src/data/lastmod.mjs';
+
 // https://astro.build/config
 //
 // NOTE redirects : les redirections 301 sont gérées par Vercel (vercel.json)
@@ -19,6 +21,16 @@ export default defineConfig({
       !page.includes('/mentions-legales') &&
       !page.includes('/commande/') &&
       !page.includes('/apercu/'),
+    // Dates réelles, page par page : jamais la date du build (cf. src/data/lastmod.mjs).
+    serialize(item) {
+      const chemin = new URL(item.url).pathname.replace(/\/+$/, '') || '/';
+      const date = lastmod[chemin];
+      if (!date) {
+        console.warn(`[sitemap] pas de date dans src/data/lastmod.mjs pour ${chemin}`);
+        return item;
+      }
+      return { ...item, lastmod: date };
+    },
   }), react()],
   vite: {
     plugins: [tailwindcss()],
