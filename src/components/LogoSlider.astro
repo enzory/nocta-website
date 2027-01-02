@@ -7,6 +7,12 @@ import jusMundiSrc       from '../assets/logos/jus-mundi.svg?url';
 import aaConseilSrc      from '../assets/logos/aa-conseil.svg?url';
 import messikaSrc        from '../assets/logos/messika.png?url';
 import originatorSrc     from '../assets/logos/originator.png?url';
+import feverSrc          from '../assets/logos/fever.svg?url';
+import mckinseySrc       from '../assets/logos/mckinsey.svg?url';
+import cavissimaSrc      from '../assets/logos/cavissima.svg?url';
+import inherentCyberSrc  from '../assets/logos/inherent-cyber.svg?url';
+import apmSrc            from '../assets/logos/apm.png?url';
+import fondationPotterSrc from '../assets/logos/fondation-potter.svg?url';
 
 // Hauteurs calibrees sur la SURFACE D'ENCRE de chaque logo (poids visuel percu),
 // pas sur leur hauteur brute : un aplat massif pese plus qu'un trace en traits fins.
@@ -40,6 +46,12 @@ const logos = [
   { src: aaConseilSrc,   alt: 'AA Conseil',          h: 68, iw: 1024, ih: 1024 },
   { src: messikaSrc,     alt: 'Messika',             h: 25, iw: 509,  ih: 143 },
   { src: originatorSrc,  alt: 'Originator',          h: 20, iw: 360,  ih: 65 },
+  { src: feverSrc,       alt: 'Fever',               h: 28, iw: 353,  ih: 120 },
+  { src: mckinseySrc,    alt: 'McKinsey & Company',  h: 15, iw: 360,  ih: 45 },
+  { src: cavissimaSrc,   alt: 'Cavissima',           h: 27, iw: 338,  ih: 94 },
+  { src: inherentCyberSrc, alt: 'Inherent Cyber',    h: 58, iw: 567,  ih: 275 },
+  { src: apmSrc,         alt: 'APM',                 h: 28, iw: 2823, ih: 960 },
+  { src: fondationPotterSrc, alt: 'Fondation Anne et Frédéric Potter', h: 20, iw: 180, ih: 30 },
 ];
 ---
 
@@ -92,7 +104,7 @@ const logos = [
     display: flex;
     align-items: center;
     width: max-content;
-    animation: scroll-logos 30s linear infinite;
+    animation: scroll-logos 52s linear infinite;
     isolation: isolate;
     will-change: transform;
   }
