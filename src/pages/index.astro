@@ -6,6 +6,7 @@ import CallToAction from '../components/CallToAction.astro';
 import LogoSlider from '../components/LogoSlider.astro';
 import HeroPleinCadre from '../components/HeroPleinCadre.astro';
 import FormatTitleCascade from '../components/FormatTitleCascade.astro';
+import BoutonDevis from '../components/BoutonDevis.astro';
 ---
 
 <Layout
@@ -155,6 +156,9 @@ import FormatTitleCascade from '../components/FormatTitleCascade.astro';
             Chaque événement,<br/>une signature.
           </h2>
           <p class="font-sans text-sm font-normal text-nocta-grey mt-4">Quelques tables que nous avons dressées.</p>
+          {/* Seul accès à /receptions depuis l'accueil hors pied de page : la page
+              n'est volontairement pas dans le menu principal. */}
+          <BoutonDevis href="/receptions" label="Voir des réceptions que nous avons servies" variant="noir" class="mt-8 text-center text-balance" />
         </div>
 
         <div class="gallery-masonry">
